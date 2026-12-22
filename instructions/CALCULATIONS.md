@@ -2,7 +2,7 @@
 
 ## Когда и как считать
 
-Для вопросов об эффективности билда и решений по прокачке используй [сервер poe_bota](../poe_bota/server.py). Если его нет среди инструментов или вызов не удался, сразу выполни [команды Python](#python) из корня проекта. Справочные вопросы о названии, описании или месте получения камня можно решать по [источникам](SOURCES.md).
+Для вопросов об эффективности билда и решений по прокачке используй [сервер poe2_planner](../poe2_planner/server.py). Если его нет среди инструментов или вызов не удался, сразу выполни [команды Python](#python) из корня проекта. Справочные вопросы о названии, описании или месте получения камня можно решать по [источникам](SOURCES.md).
 
 1. Для совета по текущему состоянию сначала [обнови сохранение через PoB](#sync), если для героя настроена синхронизация. Проверь `history(hero)` и `show(snapshot_id)`. Укажи точное имя из карточки персонажа. Сопоставь класс, уровень, дату экспорта, основное умение, активные наборы и состояние героя из вопроса. Время импорта не гарантирует свежесть данных.
 2. Если в `private/import/` есть новый доверенный экспорт этого героя, вызови `import_snapshot(filename, hero)`. Передавай только имя файла. В ответе и истории есть `snapshot_id` и `filename`. При замене исходника сделай новый импорт. Другого персонажа для расчёта не подставляй.
@@ -21,7 +21,7 @@
 1. Найди каталог `builds` героя в локальном `private/pob-sync.json`. У портативной версии программа `Path of Building-PoE2.exe` находится рядом с папкой Builds. Открой только выделенный билд `<имя> - Sync`. Если его ещё нет, создай пустой. Сохрани чужие билды и незавершённые правки в неприкосновенности.
 2. Открой Import/Export Build → Character Import → PoE2 → Start. Проверь лигу, точное имя и класс. Если сессия истекла, вход на стороне GGG выполняет пользователь. Не читай Settings.xml и не переноси токены.
 3. В выделенном билде обнови Passive Tree and Jewels, затем Items and Skills. Для полной замены оставь очистку прежних данных включённой, а Ignore weapon swap выключенным. Дождись отдельного сообщения об успехе каждого импорта. Если один не удался, не сохраняй неполный результат. После обоих проверь уровень, нажми Save и проверь изменение времени файла. Не используй Share.
-4. Вызови MCP `sync(hero)` или `python -X utf8 -m poe_bota sync --hero Kip_ochka`. Сверь `source_modified_at` в UTC со временем обновления. Передай полученные `snapshot_id` и `filename` в `calculate`. Повторное чтение того же сохранения возвращает прежний снимок. Время файла и метка последнего выбранного героя сами по себе не подтверждают оба импорта.
+4. Вызови MCP `sync(hero)` или `python -X utf8 -m poe2_planner sync --hero Kip_ochka`. Сверь `source_modified_at` в UTC со временем обновления. Передай полученные `snapshot_id` и `filename` в `calculate`. Повторное чтение того же сохранения возвращает прежний снимок. Время файла и метка последнего выбранного героя сами по себе не подтверждают оба импорта.
 5. Если рабочий стол или сервер недоступен, используй последний подходящий снимок с явной датой и оговоркой. Не называй его актуальным. Для обновления не требуется ручной экспорт, пока работает авторизация и доступно окно PoB.
 
 Пример локальной настройки для новой установки. Замени путь на фактическую папку Builds и проверь лигу. Файл исключён из Git.
@@ -54,23 +54,23 @@
 В PowerShell 7.3+ из корня проекта подставь имя и данные своего героя. Команды расчёта используют последний импорт с точным совпадением имени. Пример поддержки иллюстрирует формат команды.
 
 ```powershell
-python -X utf8 -m poe_bota history --hero Kip_ochka
-python -X utf8 -m poe_bota import Kip_ochka.xml --hero Kip_ochka
-python -X utf8 -m poe_bota show --hero Kip_ochka --json
-python -X utf8 -m poe_bota calculate --hero Kip_ochka --stats CombinedDPS Life TotalEHP ManaCost
-python -X utf8 -m poe_bota passives --hero Kip_ochka --options '{"goal":"damage","max_points":4,"evaluate":0}'
-python -X utf8 -m poe_bota experiment --hero Kip_ochka --change '{"kind":"support","group":1,"name":"Rapid Casting I"}' --stats CombinedDPS Life TotalEHP ManaCost
+python -X utf8 -m poe2_planner history --hero Kip_ochka
+python -X utf8 -m poe2_planner import Kip_ochka.xml --hero Kip_ochka
+python -X utf8 -m poe2_planner show --hero Kip_ochka --json
+python -X utf8 -m poe2_planner calculate --hero Kip_ochka --stats CombinedDPS Life TotalEHP ManaCost
+python -X utf8 -m poe2_planner passives --hero Kip_ochka --options '{"goal":"damage","max_points":4,"evaluate":0}'
+python -X utf8 -m poe2_planner experiment --hero Kip_ochka --change '{"kind":"support","group":1,"name":"Rapid Casting I"}' --stats CombinedDPS Life TotalEHP ManaCost
 ```
 
 ## Установка и проверка
 
-Windows x64, Python 3.11+ из PATH, проверено на 3.14. Стандартной библиотеки достаточно. [Конфигурация Codex](../.codex/config.toml) запускает `python -X utf8 -m poe_bota.server` через stdio. При переносе рабочего каталога обнови `cwd`. Проверь настройку командой `codex mcp get poe_bota`. Для обнаружения нового MCP может потребоваться новая сессия Codex.
+Windows x64, Python 3.11+ из PATH, проверено на 3.14. Стандартной библиотеки достаточно. [Конфигурация Codex](../.codex/config.toml) запускает `python -X utf8 -m poe2_planner.server` через stdio. При переносе рабочего каталога обнови `cwd`. Проверь настройку командой `codex mcp get poe2_planner`. Для обнаружения нового MCP может потребоваться новая сессия Codex.
 
-Движок установлен локально в `research/PoB2-0.27.0/` и исключён из Git. Для чистого клона скачай и распакуй [архив исходников PoB 2 фиксированной ревизии](https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2/archive/fe64d19f40608af7595d4a737441c7651aa33e2f.zip). Укажи распакованный каталог с `manifest.xml`, `src` и `runtime`. [Установщик](../poe_bota/setup.py) копирует только нужные файлы и проверяет версию и контрольную сумму. Существующую установку он только проверяет.
+Движок установлен локально в `research/PoB2-0.27.0/` и исключён из Git. Для чистого клона скачай и распакуй [архив исходников PoB 2 фиксированной ревизии](https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2/archive/fe64d19f40608af7595d4a737441c7651aa33e2f.zip). Укажи распакованный каталог с `manifest.xml`, `src` и `runtime`. [Установщик](../poe2_planner/setup.py) копирует только нужные файлы и проверяет версию и контрольную сумму. Существующую установку он только проверяет.
 
 ```powershell
-python -X utf8 -m poe_bota.setup 'C:\Downloads\PathOfBuilding-PoE2-fe64d19f40608af7595d4a737441c7651aa33e2f'
+python -X utf8 -m poe2_planner.setup 'C:\Downloads\PathOfBuilding-PoE2-fe64d19f40608af7595d4a737441c7651aa33e2f'
 python -X utf8 -m unittest discover -s tests -v
 ```
 
-Признак `verified` относится к контрольной сборке. [Эталон](../poe_bota/_gui_reference.py) получен при сравнении с графической версией PoB 2 на тестовой Sorceress 40-го уровня со Spark 8. [Тесты движка](../tests/test_engine.py) проверяют исходные показатели и изменения кольца, пассивки и поддержки. Это не гарантирует точность каждой игровой механики. При смене версии или изменении движка сначала повтори независимую сверку с графическим PoB на тех же вариантах, затем обнови эталон и тесты. Не отключай проверку ради получения результата.
+Признак `verified` относится к контрольной сборке. [Эталон](../poe2_planner/_gui_reference.py) получен при сравнении с графической версией PoB 2 на тестовой Sorceress 40-го уровня со Spark 8. [Тесты движка](../tests/test_engine.py) проверяют исходные показатели и изменения кольца, пассивки и поддержки. Это не гарантирует точность каждой игровой механики. При смене версии или изменении движка сначала повтори независимую сверку с графическим PoB на тех же вариантах, затем обнови эталон и тесты. Не отключай проверку ради получения результата.

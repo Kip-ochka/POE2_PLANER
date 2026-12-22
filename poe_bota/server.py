@@ -6,7 +6,7 @@ import json
 import re
 import sys
 
-from .snapshots import HOME, folder, save
+from .snapshots import HOME, folder, save, sync
 from .importer import LIMIT, require
 from . import engine, experiments, passives
 
@@ -50,6 +50,7 @@ def register(name, description, required="", optional=""):
 
 
 register("import_snapshot", "Save PoB 2 export from private/import. Returns snapshot_id.", "filename hero")
+register("sync", "Read the dedicated local PoB save after both GUI imports and Save. Does not contact GGG. Check source_modified_at.", "hero")
 register("history", "Latest snapshots, newest first, default 10.", "", "hero limit")
 register("show", "Read a snapshot by history ID.", "snapshot_id")
 register("calculate", "Recalculate original export. Optional stats names. Check verified.", "snapshot_id filename", "stats")
@@ -109,7 +110,8 @@ def snapshot(name):
 
 def brief(name, data):
     return dict(snapshot_id=name, **{k: data[k] for k in
-                ("hero", "filename", "level", "character_class", "ascendancy", "imported_at", "auto_level")})
+                ("hero", "filename", "level", "character_class", "ascendancy", "imported_at",
+                 "source_modified_at", "auto_level", "source", "league") if k in data})
 
 
 def dispatch(name, args):
@@ -117,6 +119,9 @@ def dispatch(name, args):
     check(args)
     encode(args).encode("utf-8")
     require(HOME.resolve() == HOME)
+    if name == "sync":
+        path, data = sync(HOME, args["hero"])
+        return brief(path.name, data)
     if name == "history":
         rows = []
         for path in sorted(folder(HOME, "snapshots").glob("*.json"), reverse=True):

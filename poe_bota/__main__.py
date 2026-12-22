@@ -35,6 +35,8 @@ def main():
     add = sub.add_parser("import", help="Импорт из private/import")
     add.add_argument("filename")
     add.add_argument("--hero", required=True, help="Локальное имя героя")
+    sync = sub.add_parser("sync", help="Загрузить выделенное сохранение после обновления в PoB")
+    sync.add_argument("--hero", required=True)
     for action in ("show", "history"):
         p = sub.add_parser(action)
         p.add_argument("--hero")
@@ -53,6 +55,9 @@ def main():
     base = HOME
     try:
         require(base.resolve() == base)
+        if args.action == "sync":
+            print(json.dumps(dispatch("sync", dict(hero=args.hero)), ensure_ascii=False))
+            return 0
         if args.action == "import":
             dest, data = save(base, args.filename, args.hero)
             print("Сохранено", dest.name)

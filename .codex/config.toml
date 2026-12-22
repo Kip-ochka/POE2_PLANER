@@ -1,5 +1,5 @@
-[mcp_servers.poe_bota]
+[mcp_servers.poe2_planner]
 command = 'python'
-args = ['-X', 'utf8', '-m', 'poe_bota.server']
+args = ['-X', 'utf8', '-m', 'poe2_planner.server']
 cwd = 'C:\PROJECTS\POE2_PLANER'
 tool_timeout_sec = 180

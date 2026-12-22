@@ -7,7 +7,7 @@ import tempfile
 import unittest
 from unittest.mock import patch
 
-from poe_bota import __main__ as cli, server
+from poe2_planner import __main__ as cli, server
 from tests.test_engine import BUILD
 
 
@@ -31,7 +31,7 @@ class IntegrationTests(unittest.TestCase):
         return json.loads(result["content"][0]["text"])
 
     def cli(self, *args):
-        with patch.object(sys, "argv", ["poe_bota", *args]), contextlib.redirect_stdout(io.StringIO()) as out:
+        with patch.object(sys, "argv", ["poe2_planner", *args]), contextlib.redirect_stdout(io.StringIO()) as out:
             self.assertEqual(cli.main(), 0)
             return json.loads(out.getvalue())
 

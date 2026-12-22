@@ -1,5 +1,5 @@
 import unittest
-from poe_bota import engine
+from poe2_planner import engine
 
 BUILD = b"""<PathOfBuilding2>
 <Build targetVersion="0_1" level="40" className="Sorceress" ascendClassName="None" mainSocketGroup="1" characterLevelAutoMode="false"/>
@@ -35,7 +35,7 @@ class EngineTests(unittest.TestCase):
             self.assertFalse(engine._gui_checked())
 
     def test_gui_variants(self):
-        from poe_bota.experiments import experiment
+        from poe2_planner.experiments import experiment
         cases = [
             (dict(kind="passive", add=[44871]), "EnergyShield", 10),
             (dict(kind="support", group=1, name="Controlled Destruction"), "CombinedDPS", 22.142857142857),
@@ -66,7 +66,7 @@ class EngineTests(unittest.TestCase):
             self.assertNotIn("secret", str(error.exception))
 
     def test_ring(self):
-        from poe_bota.experiments import experiment
+        from poe2_planner.experiments import experiment
         xml = BUILD.replace(b'<ItemSet id="1"/>', b'<ItemSet id="1"><Slot name="Ring 1" itemId="0"/></ItemSet>')
         ring = """Rarity: RARE
 Test Band

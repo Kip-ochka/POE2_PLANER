@@ -6,7 +6,7 @@ import tempfile
 import unittest
 from unittest.mock import patch
 
-from poe_bota import server
+from poe2_planner import server
 from tests.test_engine import BUILD
 
 

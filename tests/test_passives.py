@@ -2,7 +2,7 @@ import json
 import unittest
 from unittest.mock import patch
 
-from poe_bota.passives import advise
+from poe2_planner.passives import advise
 
 
 class PassiveTests(unittest.TestCase):
@@ -53,8 +53,8 @@ class PassiveTests(unittest.TestCase):
 
     def test_experiment(self):
         opts = dict(raw=b"private", targets=[4739, 1755])
-        with patch.dict("sys.modules", {"poe_bota.experiments": unittest.mock.Mock()}) as modules:
-            experiment = modules["poe_bota.experiments"].experiment
+        with patch.dict("sys.modules", {"poe2_planner.experiments": unittest.mock.Mock()}) as modules:
+            experiment = modules["poe2_planner.experiments"].experiment
             experiment.return_value = dict(verified=False, delta={"Life": -10}, warnings=["unknown"])
             result = advise(self.hero, opts)
             experiment.assert_called_once_with(b"private", dict(kind="passive", add=[4739], remove=[]))

@@ -1,0 +1,4 @@
+/private/
+/research/
+__pycache__/
+*.py[cod]

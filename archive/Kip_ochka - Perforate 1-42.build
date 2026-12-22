@@ -1,0 +1,2308 @@
+{
+  "name": "Kip_ochka — Perforate 1–42 → Фликер мечник 1.0",
+  "author": "Qordes",
+  "link": "https://maxroll.gg/poe2/planner/mj78gt02",
+  "ascendancy": "Duelist1",
+  "passives": [
+    {
+      "id": "projectiles18",
+      "level_interval": [
+        0,
+        100
+      ],
+      "additional_text": "<b>{<m>{ОБЩИЙ · шаг 1 · все наборы}}\r\nНачни с урона атак. Пока играешь одним набором, продолжай общие шаги 2–30. Соседняя скорость атаки для II нужна, когда назначишь туда Наступление.\r\nДалее общий шаг 2 (Attack Damage)."
+    },
+    {
+      "id": "attack_speed2_",
+      "level_interval": [
+        0,
+        100
+      ],
+      "weapon_set": 2,
+      "additional_text": "<b>{<m>{ТОЛЬКО II · шаг 1 · Наступление}}\r\nВыбери набор II и начни от общего шага 1. Бери, когда Наступление назначено на II с двумя Зелёными бивнями. Пока оно на I, пропусти зелёную ветку.\r\nДалее II · 2 (Attack Speed)."
+    },
+    {
+      "id": "attack_speed1",
+      "level_interval": [
+        0,
+        100
+      ],
+      "weapon_set": 2,
+      "additional_text": "<b>{<m>{ТОЛЬКО II · шаг 2 · Наступление}}\r\nБери от II · 1. Начало ветки у общего шага 1.\r\nДалее II · 3 (Attack Speed) от II · 1."
+    },
+    {
+      "id": "attack_speed14",
+      "level_interval": [
+        0,
+        100
+      ],
+      "weapon_set": 2,
+      "additional_text": "<b>{<m>{ТОЛЬКО II · шаг 3 · Наступление}}\r\nБери от II · 1. Начало ветки у общего шага 1.\r\nДля II · 4 нужен общий шаг 20. Если его нет, продолжай общий путь."
+    },
+    {
+      "id": "projectiles19",
+      "level_interval": [
+        0,
+        100
+      ],
+      "additional_text": "<b>{<m>{ОБЩИЙ · шаг 2 · все наборы}}\r\nОставь режим общих очков. Шаг 2 ведёт к урону атак, а скорость атаки рядом относится к набору II.\r\nДалее общий шаг 3 (Attack Damage)."
+    },
+    {
+      "id": "projectiles20",
+      "level_interval": [
+        0,
+        100
+      ],
+      "additional_text": "<b>{<m>{ОБЩИЙ · шаг 3 · все наборы}}\r\nУ Дуэлянта здесь урон атак. Названия из экспорта про снаряды относятся к базовому дереву.\r\nДалее общий шаг 4 (Attack Damage)."
+    },
+    {
+      "id": "projectiles21_",
+      "level_interval": [
+        0,
+        100
+      ],
+      "additional_text": "<b>{<m>{ОБЩИЙ · шаг 4 · все наборы}}\r\nПродолжай к Guts and Glory. Соседний узел скорости атаки относится к II.\r\nДалее общий шаг 5 (Guts and Glory)."
+    },
+    {
+      "id": "duelist_mercenary_notable2",
+      "level_interval": [
+        0,
+        100
+      ],
+      "additional_text": "<b>{<m>{ОБЩИЙ · шаг 5 · все наборы}}\r\nДуэлянт получает урон атак, силу и ловкость. Дальше иди к урону ближнего боя.\r\nДалее общий шаг 6 (Melee Damage)."
+    },
+    {
+      "id": "projectiles7",
+      "level_interval": [
+        0,
+        100
+      ],
+      "additional_text": "<b>{<m>{ОБЩИЙ · шаг 6 · все наборы}}\r\nДалее общий шаг 7 (Melee Damage)."
+    },
+    {
+      "id": "projectiles6__",
+      "level_interval": [
+        0,
+        100
+      ],
+      "additional_text": "<b>{<m>{ОБЩИЙ · шаг 7 · все наборы}}\r\nДалее общий шаг 8 (Armed to the Teeth)."
+    },
+    {
+      "id": "projectiles28_",
+      "level_interval": [
+        0,
+        100
+      ],
+      "additional_text": "<b>{<m>{ОБЩИЙ · шаг 8 · все наборы}}\r\nДалее общий шаг 9 (Melee Damage)."
+    },
+    {
+      "id": "projectiles4__",
+      "level_interval": [
+        0,
+        100
+      ],
+      "additional_text": "<b>{<m>{ОБЩИЙ · шаг 9 · все наборы}}\r\nДальше выбирай характеристики в общем режиме. Цвет характеристики не указывает набор.\r\nДалее общий шаг 10 (ловкость)."
+    },
+    {
+      "id": "dexterity30_",
+      "level_interval": [
+        0,
+        100
+      ],
+      "additional_text": "<b>{<m>{ОБЩИЙ · шаг 10 · ловкость · все наборы}}\r\nЛовкость нужна во всех наборах. Отсюда позже начнутся I · 24 и II · 24.\r\nДалее общий шаг 11 (ловкость)."
+    },
+    {
+      "id": "strength37",
+      "level_interval": [
+        0,
+        100
+      ],
+      "additional_text": "<b>{<m>{ОБЩИЙ · шаг 11 · ловкость · все наборы}}\r\nОтсюда позже можно взять II · 21–23 для парирования.\r\nДалее общий шаг 12 (ловкость)."
+    },
+    {
+      "id": "strength36",
+      "level_interval": [
+        0,
+        100
+      ],
+      "additional_text": "<b>{<m>{ОБЩИЙ · шаг 12 · ловкость · все наборы}}\r\nОтсюда позже идёт I · 18–23 для двуручного оружия.\r\nДалее общий шаг 13 (ловкость)."
+    },
+    {
+      "id": "strength38",
+      "level_interval": [
+        0,
+        100
+      ],
+      "additional_text": "<b>{<m>{ОБЩИЙ · шаг 13 · ловкость · все наборы}}\r\nЕсли для камня не хватает характеристик, добери их на вещах или оставь предыдущий ранг.\r\nДалее общий шаг 14 (сила)."
+    },
+    {
+      "id": "strength39_",
+      "level_interval": [
+        0,
+        100
+      ],
+      "additional_text": "<b>{<m>{ОБЩИЙ · шаг 14 · сила · все наборы}}\r\nЕсли для камня не хватает характеристик, добери их на вещах или оставь предыдущий ранг.\r\nДалее общий шаг 15 (ловкость)."
+    },
+    {
+      "id": "strength40_",
+      "level_interval": [
+        0,
+        100
+      ],
+      "additional_text": "<b>{<m>{ОБЩИЙ · шаг 15 · ловкость · все наборы}}\r\nЕсли для камня не хватает характеристик, добери их на вещах или оставь предыдущий ранг.\r\nДалее общий шаг 16 (ловкость)."
+    },
+    {
+      "id": "strength41",
+      "level_interval": [
+        0,
+        100
+      ],
+      "additional_text": "<b>{<m>{ОБЩИЙ · шаг 16 · ловкость · все наборы}}\r\nЕсли для камня не хватает характеристик, добери их на вещах или оставь предыдущий ранг.\r\nДалее общий шаг 17 (сила)."
+    },
+    {
+      "id": "strength42",
+      "level_interval": [
+        0,
+        100
+      ],
+      "additional_text": "<b>{<m>{ОБЩИЙ · шаг 17 · сила · все наборы}}\r\nОтсюда отходит I · 3–6 для площади атак. Пока иди к общему шагу 18.\r\nДалее общий шаг 18 (сила)."
+    },
+    {
+      "id": "strength22",
+      "level_interval": [
+        0,
+        100
+      ],
+      "additional_text": "<b>{<m>{ОБЩИЙ · шаг 18 · сила · все наборы}}\r\nЕсли для камня не хватает характеристик, добери их на вещах или оставь предыдущий ранг.\r\nДалее общий шаг 19 (сила)."
+    },
+    {
+      "id": "strength21",
+      "level_interval": [
+        0,
+        100
+      ],
+      "additional_text": "<b>{<m>{ОБЩИЙ · шаг 19 · сила · все наборы}}\r\nЗапомни развилку. После общего шага 27 вернись сюда за общими 28–30.\r\nДалее общий шаг 20 (сила)."
+    },
+    {
+      "id": "strength19",
+      "level_interval": [
+        0,
+        100
+      ],
+      "additional_text": "<b>{<m>{ОБЩИЙ · шаг 20 · сила · все наборы}}\r\nЕсли Наступление уже на II и взяты II · 1–3, отсюда бери II · 4–7. С одним набором пропусти эту ветку.\r\nДалее общий шаг 21 (Melee Damage)."
+    },
+    {
+      "id": "strength58",
+      "level_interval": [
+        0,
+        100
+      ],
+      "weapon_set": 2,
+      "additional_text": "<b>{<m>{ТОЛЬКО II · шаг 4 · сила · Наступление}}\r\nВыбери набор II и начни от общего шага 20. Для скорости Наступления на II.\r\nДалее II · 5 (Skill Speed)."
+    },
+    {
+      "id": "attack_speed53",
+      "level_interval": [
+        0,
+        100
+      ],
+      "weapon_set": 2,
+      "additional_text": "<b>{<m>{ТОЛЬКО II · шаг 5 · Наступление}}\r\nБери от II · 4. Начало ветки у общего шага 20.\r\nДалее II · 6 (Skill Speed)."
+    },
+    {
+      "id": "attack_speed54",
+      "level_interval": [
+        0,
+        100
+      ],
+      "weapon_set": 2,
+      "additional_text": "<b>{<m>{ТОЛЬКО II · шаг 6 · Наступление}}\r\nБери от II · 5. Начало ветки у общего шага 20.\r\nДалее II · 7 (Blood Rush)."
+    },
+    {
+      "id": "attack_speed55",
+      "level_interval": [
+        0,
+        100
+      ],
+      "weapon_set": 2,
+      "additional_text": "<b>{<m>{ТОЛЬКО II · шаг 7 · Наступление}}\r\nБери от II · 6. Начало ветки у общего шага 20.\r\nДля продолжения общего пути отключи выбор набора."
+    },
+    {
+      "id": "melee19",
+      "level_interval": [
+        0,
+        100
+      ],
+      "additional_text": "<b>{<m>{ОБЩИЙ · шаг 21 · все наборы}}\r\nДалее общий шаг 22 (Melee Damage)."
+    },
+    {
+      "id": "melee56",
+      "level_interval": [
+        0,
+        100
+      ],
+      "additional_text": "<b>{<m>{ОБЩИЙ · шаг 22 · все наборы}}\r\nДалее общий шаг 23 (Smash)."
+    },
+    {
+      "id": "melee55",
+      "level_interval": [
+        0,
+        100
+      ],
+      "additional_text": "<b>{<m>{ОБЩИЙ · шаг 23 · все наборы}}\r\nДалее общий шаг 24 (Melee Damage)."
+    },
+    {
+      "id": "melee54",
+      "level_interval": [
+        0,
+        100
+      ],
+      "additional_text": "<b>{<m>{ОБЩИЙ · шаг 24 · все наборы}}\r\nДалее общий шаг 25 (Brutal)."
+    },
+    {
+      "id": "marauder_brute_notable1",
+      "level_interval": [
+        0,
+        100
+      ],
+      "additional_text": "<b>{<m>{ОБЩИЙ · шаг 25 · все наборы}}\r\nДалее общий шаг 26 (Armour)."
+    },
+    {
+      "id": "armour5",
+      "level_interval": [
+        0,
+        100
+      ],
+      "additional_text": "<b>{<m>{ОБЩИЙ · шаг 26 · все наборы}}\r\nДалее общий шаг 27 (Sturdy Metal)."
+    },
+    {
+      "id": "armour35",
+      "level_interval": [
+        0,
+        100
+      ],
+      "additional_text": "<b>{<m>{ОБЩИЙ · шаг 27 · все наборы}}\r\nЗа уроном двуручного оружия вернись к общему шагу 19. Шаги 28–30 тоже общие.\r\nДалее общий шаг 28 (Two Handed Damage) от общего шага 19."
+    },
+    {
+      "id": "two_handed1",
+      "level_interval": [
+        0,
+        100
+      ],
+      "additional_text": "<b>{<m>{ОБЩИЙ · шаг 28 · все наборы}}\r\nБери от общего шага 19.\r\nВсе три узла 28–30 бери в общем режиме, даже если двуручный меч только в I.\r\nДалее общий шаг 29 (Two Handed Damage)."
+    },
+    {
+      "id": "two_handed2",
+      "level_interval": [
+        0,
+        100
+      ],
+      "additional_text": "<b>{<m>{ОБЩИЙ · шаг 29 · все наборы}}\r\nПоследний общий узел этой ветки — 30. Выбирай набор I только для следующего за ним узла урона.\r\nДалее общий шаг 30 (Two Handed Damage)."
+    },
+    {
+      "id": "two_handed3",
+      "level_interval": [
+        0,
+        100
+      ],
+      "additional_text": "<b>{<m>{ОБЩИЙ · шаг 30 · все наборы}}\r\nС двуручным мечом выбери I для следующих двух узлов до Singular Purpose включительно. С одноручным пропусти их. За бронёй вернись в общий режим.\r\nДалее общий шаг 31 (Armour) от общего шага 18."
+    },
+    {
+      "id": "two_handed4",
+      "level_interval": [
+        0,
+        100
+      ],
+      "weapon_set": 1,
+      "additional_text": "<b>{<m>{ТОЛЬКО I · шаг 1 · основная атака}}\r\nВыбери набор I и начни от общего шага 30. С двуручным мечом в I возьми оба узла, включая Singular Purpose. С одноручным пока пропусти их.\r\nДалее I · 2 (Singular Purpose)."
+    },
+    {
+      "id": "two_handed8",
+      "level_interval": [
+        0,
+        100
+      ],
+      "weapon_set": 1,
+      "additional_text": "<b>{<m>{ТОЛЬКО I · шаг 2 · основная атака}}\r\nБери от I · 1. Начало ветки у общего шага 30.\r\nВерни общий режим. Если остановился на 30, бери 31 от общего 18."
+    },
+    {
+      "id": "armour19",
+      "level_interval": [
+        0,
+        100
+      ],
+      "additional_text": "<b>{<m>{ОБЩИЙ · шаг 31 · все наборы}}\r\nБери от общего шага 18.\r\nОтключи выбор набора. Броня нужна на всех наборах.\r\nДалее общий шаг 32 (Armour)."
+    },
+    {
+      "id": "armour8",
+      "level_interval": [
+        0,
+        100
+      ],
+      "additional_text": "<b>{<m>{ОБЩИЙ · шаг 32 · все наборы}}\r\nДалее общий шаг 33 (Armour)."
+    },
+    {
+      "id": "armour11",
+      "level_interval": [
+        0,
+        100
+      ],
+      "additional_text": "<b>{<m>{ОБЩИЙ · шаг 33 · все наборы}}\r\nДалее общий шаг 34 (Polished Iron)."
+    },
+    {
+      "id": "armour12",
+      "level_interval": [
+        0,
+        100
+      ],
+      "additional_text": "<b>{<m>{ОБЩИЙ · шаг 34 · все наборы}}\r\nДалее общий шаг 35 (Armour) от общего шага 31."
+    },
+    {
+      "id": "armour20",
+      "level_interval": [
+        0,
+        100
+      ],
+      "additional_text": "<b>{<m>{ОБЩИЙ · шаг 35 · все наборы}}\r\nБери от общего шага 31.\r\nДалее общий шаг 36 (Armour)."
+    },
+    {
+      "id": "armour22",
+      "level_interval": [
+        0,
+        100
+      ],
+      "additional_text": "<b>{<m>{ОБЩИЙ · шаг 36 · все наборы}}\r\nДалее общий шаг 37 (Blade Catcher)."
+    },
+    {
+      "id": "armour32",
+      "level_interval": [
+        0,
+        100
+      ],
+      "additional_text": "<b>{<m>{ОБЩИЙ · шаг 37 · все наборы}}\r\nЕсли нужна площадь атак, выбери I и пройди I · 3–6 от общего 17. Затем снова выбери общие очки.\r\nДалее общий шаг 38 (Rage on Hit) от общего шага 16."
+    },
+    {
+      "id": "area_attacks20",
+      "level_interval": [
+        0,
+        100
+      ],
+      "weapon_set": 1,
+      "additional_text": "<b>{<m>{ТОЛЬКО I · шаг 3 · основная атака}}\r\nВыбери набор I и начни от общего шага 17. Для площади атак. Можно взять и с одноручным мечом.\r\nДалее I · 4 (Attack Area Damage and Area)."
+    },
+    {
+      "id": "area_attacks21",
+      "level_interval": [
+        0,
+        100
+      ],
+      "weapon_set": 1,
+      "additional_text": "<b>{<m>{ТОЛЬКО I · шаг 4 · основная атака}}\r\nБери от I · 3. Начало ветки у общего шага 17.\r\nДалее I · 5 (Attack Area Damage and Area)."
+    },
+    {
+      "id": "area_attacks22",
+      "level_interval": [
+        0,
+        100
+      ],
+      "weapon_set": 1,
+      "additional_text": "<b>{<m>{ТОЛЬКО I · шаг 5 · основная атака}}\r\nБери от I · 4. Начало ветки у общего шага 17.\r\nДалее I · 6 (Devastation)."
+    },
+    {
+      "id": "area_attacks28",
+      "level_interval": [
+        0,
+        100
+      ],
+      "weapon_set": 1,
+      "additional_text": "<b>{<m>{ТОЛЬКО I · шаг 6 · основная атака}}\r\nБери от I · 5. Начало ветки у общего шага 17.\r\nДля продолжения общего пути отключи выбор набора."
+    },
+    {
+      "id": "rage8",
+      "level_interval": [
+        0,
+        100
+      ],
+      "additional_text": "<b>{<m>{ОБЩИЙ · шаг 38 · все наборы}}\r\nБери от общего шага 16.\r\nДалее общий шаг 39 (сила) от общего шага 15."
+    },
+    {
+      "id": "strength50",
+      "level_interval": [
+        0,
+        100
+      ],
+      "additional_text": "<b>{<m>{ОБЩИЙ · шаг 39 · сила · все наборы}}\r\nБери от общего шага 15.\r\nОтсюда позже бери II · 18–20 для похищения здоровья.\r\nДалее общий шаг 40 (сила)."
+    },
+    {
+      "id": "strength79",
+      "level_interval": [
+        0,
+        100
+      ],
+      "additional_text": "<b>{<m>{ОБЩИЙ · шаг 40 · сила · все наборы}}\r\nОтсюда позже бери II · 13–17 для скорости атаки.\r\nДалее общий шаг 41 (сила)."
+    },
+    {
+      "id": "strength76",
+      "level_interval": [
+        0,
+        100
+      ],
+      "additional_text": "<b>{<m>{ОБЩИЙ · шаг 41 · сила · все наборы}}\r\nОтсюда идут две отдельные ветки. Для зарядов выбери I · 7–9. Если клич уже на III, можно начать III · 19–27.\r\nДалее общий шаг 42 (ловкость)."
+    },
+    {
+      "id": "accuracy14",
+      "level_interval": [
+        0,
+        100
+      ],
+      "weapon_set": 1,
+      "additional_text": "<b>{<m>{ТОЛЬКО I · шаг 7 · основная атака}}\r\nВыбери набор I и начни от общего шага 41. Для зарядов Потрошения.\r\nДалее I · 8 (Frenzy Charge Duration)."
+    },
+    {
+      "id": "accuracy6",
+      "level_interval": [
+        0,
+        100
+      ],
+      "weapon_set": 1,
+      "additional_text": "<b>{<m>{ТОЛЬКО I · шаг 8 · основная атака}}\r\nБери от I · 7. Начало ветки у общего шага 41.\r\nДалее I · 9 (Combat Prowess)."
+    },
+    {
+      "id": "accuracy17",
+      "level_interval": [
+        0,
+        100
+      ],
+      "weapon_set": 1,
+      "additional_text": "<b>{<m>{ТОЛЬКО I · шаг 9 · основная атака}}\r\nБери от I · 8. Начало ветки у общего шага 41.\r\nДля продолжения общего пути отключи выбор набора."
+    },
+    {
+      "id": "attributes18",
+      "level_interval": [
+        0,
+        100
+      ],
+      "additional_text": "<b>{<m>{ОБЩИЙ · шаг 42 · ловкость · все наборы}}\r\nВернись к общим очкам после ответвлений I и III.\r\nДалее общий шаг 43 (сила)."
+    },
+    {
+      "id": "attributes17_",
+      "level_interval": [
+        0,
+        100
+      ],
+      "additional_text": "<b>{<m>{ОБЩИЙ · шаг 43 · сила · все наборы}}\r\nДалее общий шаг 44 (ловкость)."
+    },
+    {
+      "id": "attributes85",
+      "level_interval": [
+        0,
+        100
+      ],
+      "additional_text": "<b>{<m>{ОБЩИЙ · шаг 44 · ловкость · все наборы}}\r\nДалее общий шаг 45 (сила)."
+    },
+    {
+      "id": "strength85",
+      "level_interval": [
+        0,
+        100
+      ],
+      "additional_text": "<b>{<m>{ОБЩИЙ · шаг 45 · сила · все наборы}}\r\nДалее общий шаг 46 (сила)."
+    },
+    {
+      "id": "strength84",
+      "level_interval": [
+        0,
+        100
+      ],
+      "additional_text": "<b>{<m>{ОБЩИЙ · шаг 46 · сила · все наборы}}\r\nДалее общий шаг 47 (ловкость)."
+    },
+    {
+      "id": "attributes7",
+      "level_interval": [
+        0,
+        100
+      ],
+      "additional_text": "<b>{<m>{ОБЩИЙ · шаг 47 · ловкость · все наборы}}\r\nДалее общий шаг 48 (Sword Damage)."
+    },
+    {
+      "id": "sword1",
+      "level_interval": [
+        0,
+        100
+      ],
+      "additional_text": "<b>{<m>{ОБЩИЙ · шаг 48 · все наборы}}\r\nДалее общий шаг 49 (Sword Speed)."
+    },
+    {
+      "id": "sword7_",
+      "level_interval": [
+        0,
+        100
+      ],
+      "additional_text": "<b>{<m>{ОБЩИЙ · шаг 49 · все наборы}}\r\nДалее общий шаг 50 (Sword Speed)."
+    },
+    {
+      "id": "sword8",
+      "level_interval": [
+        0,
+        100
+      ],
+      "additional_text": "<b>{<m>{ОБЩИЙ · шаг 50 · все наборы}}\r\nДалее общий шаг 51 (Sword Damage)."
+    },
+    {
+      "id": "sword11_",
+      "level_interval": [
+        0,
+        100
+      ],
+      "additional_text": "<b>{<m>{ОБЩИЙ · шаг 51 · все наборы}}\r\nДалее общий шаг 52 (Jewel Socket)."
+    },
+    {
+      "id": "jewel_slot1974",
+      "level_interval": [
+        0,
+        100
+      ],
+      "additional_text": "<b>{<m>{ОБЩИЙ · шаг 52 · все наборы}}\r\nГнездо самоцвета бери общим очком.\r\nДалее общий шаг 53 (Ripping Blade) от общего шага 51."
+    },
+    {
+      "id": "sword14",
+      "level_interval": [
+        0,
+        100
+      ],
+      "additional_text": "<b>{<m>{ОБЩИЙ · шаг 53 · все наборы}}\r\nБери от общего шага 51.\r\nДалее общий шаг 54 (ловкость) от общего шага 47."
+    },
+    {
+      "id": "strength83",
+      "level_interval": [
+        0,
+        100
+      ],
+      "additional_text": "<b>{<m>{ОБЩИЙ · шаг 54 · ловкость · все наборы}}\r\nБери от общего шага 47.\r\nДалее общий шаг 55 (сила)."
+    },
+    {
+      "id": "strength81",
+      "level_interval": [
+        0,
+        100
+      ],
+      "additional_text": "<b>{<m>{ОБЩИЙ · шаг 55 · сила · все наборы}}\r\nДля Наступления на II отсюда доступны II · 8–12. Сначала проверь, что взяты II · 1–7.\r\nДалее общий шаг 56 (All Attributes)."
+    },
+    {
+      "id": "attributes107",
+      "level_interval": [
+        0,
+        100
+      ],
+      "additional_text": "<b>{<m>{ОБЩИЙ · шаг 56 · все наборы}}\r\nДалее общий шаг 57 (Strength)."
+    },
+    {
+      "id": "attributes103",
+      "level_interval": [
+        0,
+        100
+      ],
+      "additional_text": "<b>{<m>{ОБЩИЙ · шаг 57 · все наборы}}\r\nДалее общий шаг 58 (Strength)."
+    },
+    {
+      "id": "attributes101",
+      "level_interval": [
+        0,
+        100
+      ],
+      "additional_text": "<b>{<m>{ОБЩИЙ · шаг 58 · все наборы}}\r\nДалее общий шаг 59 (Gem Enthusiast)."
+    },
+    {
+      "id": "attributes100_",
+      "level_interval": [
+        0,
+        100
+      ],
+      "additional_text": "<b>{<m>{ОБЩИЙ · шаг 59 · все наборы}}\r\nДалее общий шаг 60 (All Attributes) от общего шага 55."
+    },
+    {
+      "id": "attributes108",
+      "level_interval": [
+        0,
+        100
+      ],
+      "additional_text": "<b>{<m>{ОБЩИЙ · шаг 60 · все наборы}}\r\nБери от общего шага 55.\r\nДалее общий шаг 61 (Strength)."
+    },
+    {
+      "id": "attributes109",
+      "level_interval": [
+        0,
+        100
+      ],
+      "additional_text": "<b>{<m>{ОБЩИЙ · шаг 61 · все наборы}}\r\nДалее общий шаг 62 (Strength)."
+    },
+    {
+      "id": "attributes112",
+      "level_interval": [
+        0,
+        100
+      ],
+      "additional_text": "<b>{<m>{ОБЩИЙ · шаг 62 · все наборы}}\r\nДалее общий шаг 63 (Crystallised Immunities)."
+    },
+    {
+      "id": "attributes115",
+      "level_interval": [
+        0,
+        100
+      ],
+      "additional_text": "<b>{<m>{ОБЩИЙ · шаг 63 · все наборы}}\r\nДалее общий шаг 64 (сила) от общего шага 55."
+    },
+    {
+      "id": "dexterity79",
+      "level_interval": [
+        0,
+        100
+      ],
+      "additional_text": "<b>{<m>{ОБЩИЙ · шаг 64 · сила · все наборы}}\r\nБери от общего шага 55.\r\nДалее общий шаг 65 (сила)."
+    },
+    {
+      "id": "strength82",
+      "level_interval": [
+        0,
+        100
+      ],
+      "additional_text": "<b>{<m>{ОБЩИЙ · шаг 65 · сила · все наборы}}\r\nДалее общий шаг 66 (Reduced Slows on You)."
+    },
+    {
+      "id": "cooldowns18",
+      "level_interval": [
+        0,
+        100
+      ],
+      "additional_text": "<b>{<m>{ОБЩИЙ · шаг 66 · все наборы}}\r\nДалее общий шаг 67 (Reduced Slows on You)."
+    },
+    {
+      "id": "cooldowns19",
+      "level_interval": [
+        0,
+        100
+      ],
+      "additional_text": "<b>{<m>{ОБЩИЙ · шаг 67 · все наборы}}\r\nДалее общий шаг 68 (Momentum)."
+    },
+    {
+      "id": "cooldowns13",
+      "level_interval": [
+        0,
+        100
+      ],
+      "additional_text": "<b>{<m>{ОБЩИЙ · шаг 68 · все наборы}}\r\nДалее общий шаг 69 (Life Leech) от общего шага 45."
+    },
+    {
+      "id": "dexterity77",
+      "level_interval": [
+        0,
+        100
+      ],
+      "weapon_set": 2,
+      "additional_text": "<b>{<m>{ТОЛЬКО II · шаг 8 · сила · Наступление}}\r\nВыбери набор II и начни от общего шага 55. Для скорости атаки на II.\r\nДалее II · 9 (Attack Speed)."
+    },
+    {
+      "id": "attack_speed42",
+      "level_interval": [
+        0,
+        100
+      ],
+      "weapon_set": 2,
+      "additional_text": "<b>{<m>{ТОЛЬКО II · шаг 9 · Наступление}}\r\nБери от II · 8. Начало ветки у общего шага 55.\r\nДалее II · 10 (Attack Speed)."
+    },
+    {
+      "id": "attack_speed45",
+      "level_interval": [
+        0,
+        100
+      ],
+      "weapon_set": 2,
+      "additional_text": "<b>{<m>{ТОЛЬКО II · шаг 10 · Наступление}}\r\nБери от II · 9. Начало ветки у общего шага 55.\r\nДалее II · 11 (Attack Speed)."
+    },
+    {
+      "id": "attack_speed43",
+      "level_interval": [
+        0,
+        100
+      ],
+      "weapon_set": 2,
+      "additional_text": "<b>{<m>{ТОЛЬКО II · шаг 11 · Наступление}}\r\nБери от II · 10. Начало ветки у общего шага 55.\r\nДалее II · 12 (Sand in the Eyes)."
+    },
+    {
+      "id": "attack_speed35",
+      "level_interval": [
+        0,
+        100
+      ],
+      "weapon_set": 2,
+      "additional_text": "<b>{<m>{ТОЛЬКО II · шаг 12 · Наступление}}\r\nБери от II · 11. Начало ветки у общего шага 55.\r\nДля продолжения общего пути отключи выбор набора."
+    },
+    {
+      "id": "life_leech25",
+      "level_interval": [
+        0,
+        100
+      ],
+      "additional_text": "<b>{<m>{ОБЩИЙ · шаг 69 · все наборы}}\r\nБери от общего шага 45.\r\nДалее общий шаг 70 (Life Leech and Life)."
+    },
+    {
+      "id": "life_leech28_",
+      "level_interval": [
+        0,
+        100
+      ],
+      "additional_text": "<b>{<m>{ОБЩИЙ · шаг 70 · все наборы}}\r\nДалее общий шаг 71 (Goring)."
+    },
+    {
+      "id": "life_leech16",
+      "level_interval": [
+        0,
+        100
+      ],
+      "additional_text": "<b>{<m>{ОБЩИЙ · шаг 71 · все наборы}}\r\nДалее общий шаг 72 (сила) от общего шага 44."
+    },
+    {
+      "id": "strength71",
+      "level_interval": [
+        0,
+        100
+      ],
+      "additional_text": "<b>{<m>{ОБЩИЙ · шаг 72 · сила · все наборы}}\r\nБери от общего шага 44.\r\nДля Потрошения отсюда бери I · 10–17. Для клича на III отсюда начинай III · 1–4. Перед шагом 73 верни общий режим.\r\nДалее общий шаг 73 (сила)."
+    },
+    {
+      "id": "boosted_skills4",
+      "level_interval": [
+        0,
+        100
+      ],
+      "weapon_set": 1,
+      "additional_text": "<b>{<m>{ТОЛЬКО I · шаг 10 · основная атака}}\r\nВыбери набор I и начни от общего шага 72. Для урона и площади усиленных умений.\r\nДалее I · 11 (Boosted Skill Intimidate Chance)."
+    },
+    {
+      "id": "boosted_skills5",
+      "level_interval": [
+        0,
+        100
+      ],
+      "weapon_set": 1,
+      "additional_text": "<b>{<m>{ТОЛЬКО I · шаг 11 · основная атака}}\r\nБери от I · 10. Начало ветки у общего шага 72.\r\nДалее I · 12 (Boosted Skill Intimidate Chance)."
+    },
+    {
+      "id": "boosted_skills6__",
+      "level_interval": [
+        0,
+        100
+      ],
+      "weapon_set": 1,
+      "additional_text": "<b>{<m>{ТОЛЬКО I · шаг 12 · основная атака}}\r\nБери от I · 11. Начало ветки у общего шага 72.\r\nДалее I · 13 (For Justice)."
+    },
+    {
+      "id": "boosted_skills2",
+      "level_interval": [
+        0,
+        100
+      ],
+      "weapon_set": 1,
+      "additional_text": "<b>{<m>{ТОЛЬКО I · шаг 13 · основная атака}}\r\nБери от I · 12. Начало ветки у общего шага 72.\r\nДалее I · 14 (Boosted Skill Area of Effect) от I · 10."
+    },
+    {
+      "id": "boosted_skills14",
+      "level_interval": [
+        0,
+        100
+      ],
+      "weapon_set": 1,
+      "additional_text": "<b>{<m>{ТОЛЬКО I · шаг 14 · основная атака}}\r\nБери от I · 10. Начало ветки у общего шага 72.\r\nДалее I · 15 (Boosted Skill Area of Effect)."
+    },
+    {
+      "id": "boosted_skills15",
+      "level_interval": [
+        0,
+        100
+      ],
+      "weapon_set": 1,
+      "additional_text": "<b>{<m>{ТОЛЬКО I · шаг 15 · основная атака}}\r\nБери от I · 14. Начало ветки у общего шага 72.\r\nДалее I · 16 (For Battle)."
+    },
+    {
+      "id": "boosted_skills3",
+      "level_interval": [
+        0,
+        100
+      ],
+      "weapon_set": 1,
+      "additional_text": "<b>{<m>{ТОЛЬКО I · шаг 16 · основная атака}}\r\nБери от I · 15. Начало ветки у общего шага 72.\r\nДалее I · 17 (Boosted Skill Damage) от I · 10."
+    },
+    {
+      "id": "boosted_skills9",
+      "level_interval": [
+        0,
+        100
+      ],
+      "weapon_set": 1,
+      "additional_text": "<b>{<m>{ТОЛЬКО I · шаг 17 · основная атака}}\r\nБери от I · 10. Начало ветки у общего шага 72.\r\nДля продолжения общего пути отключи выбор набора."
+    },
+    {
+      "id": "attributes6",
+      "level_interval": [
+        0,
+        100
+      ],
+      "additional_text": "<b>{<m>{ОБЩИЙ · шаг 73 · сила · все наборы}}\r\nМежду ветками клича нужны общие шаги 73 и 74.\r\nДалее общий шаг 74 (сила)."
+    },
+    {
+      "id": "strength70",
+      "level_interval": [
+        0,
+        100
+      ],
+      "additional_text": "<b>{<m>{ОБЩИЙ · шаг 74 · сила · все наборы}}\r\nДля клича на III отсюда бери III · 5–18. Для Крови гиганта верни общий режим.\r\nДалее общий шаг 75 (Giant's Blood)."
+    },
+    {
+      "id": "passive_keystone_giants_blood",
+      "level_interval": [
+        0,
+        100
+      ],
+      "additional_text": "<b>{<m>{ОБЩИЙ · шаг 75 · все наборы}}\r\nДля двух двуручных мечей. Проверь утроенные требования оружия на каждом наборе. Здоровье от силы уменьшается вдвое. Если не хватает характеристик, отложи этот узел.\r\nДалее общий шаг 76 (Armour) от общего шага 73."
+    },
+    {
+      "id": "armour47",
+      "level_interval": [
+        0,
+        100
+      ],
+      "additional_text": "<b>{<m>{ОБЩИЙ · шаг 76 · все наборы}}\r\nБери от общего шага 73.\r\nДалее общий шаг 77 (Armour)."
+    },
+    {
+      "id": "armour46",
+      "level_interval": [
+        0,
+        100
+      ],
+      "additional_text": "<b>{<m>{ОБЩИЙ · шаг 77 · все наборы}}\r\nДалее общий шаг 78 (Armour)."
+    },
+    {
+      "id": "armour48",
+      "level_interval": [
+        0,
+        100
+      ],
+      "additional_text": "<b>{<m>{ОБЩИЙ · шаг 78 · все наборы}}\r\nДалее общий шаг 79 (Tempered Defences)."
+    },
+    {
+      "id": "armour49",
+      "level_interval": [
+        0,
+        100
+      ],
+      "additional_text": "<b>{<m>{ОБЩИЙ · шаг 79 · все наборы}}\r\nДалее общий шаг 80 (Maximum Rage) от общего шага 43."
+    },
+    {
+      "id": "rage3",
+      "level_interval": [
+        0,
+        100
+      ],
+      "additional_text": "<b>{<m>{ОБЩИЙ · шаг 80 · все наборы}}\r\nБери от общего шага 43.\r\nДалее общий шаг 81 (Maximum Rage)."
+    },
+    {
+      "id": "rage2",
+      "level_interval": [
+        0,
+        100
+      ],
+      "additional_text": "<b>{<m>{ОБЩИЙ · шаг 81 · все наборы}}\r\nДалее общий шаг 82 (Maximum Rage)."
+    },
+    {
+      "id": "rage1",
+      "level_interval": [
+        0,
+        100
+      ],
+      "additional_text": "<b>{<m>{ОБЩИЙ · шаг 82 · все наборы}}\r\nДалее общий шаг 83 (Battle Trance)."
+    },
+    {
+      "id": "rage6",
+      "level_interval": [
+        0,
+        100
+      ],
+      "additional_text": "<b>{<m>{ОБЩИЙ · шаг 83 · все наборы}}\r\nДалее общий шаг 84 (Armour Break and Physical Damage) от общего шага 14."
+    },
+    {
+      "id": "attack_speed28",
+      "level_interval": [
+        0,
+        100
+      ],
+      "weapon_set": 2,
+      "additional_text": "<b>{<m>{ТОЛЬКО II · шаг 13 · Наступление}}\r\nВыбери набор II и начни от общего шага 40. Для скорости атаки на II.\r\nДалее II · 14 (Attack Speed)."
+    },
+    {
+      "id": "attack_speed13_",
+      "level_interval": [
+        0,
+        100
+      ],
+      "weapon_set": 2,
+      "additional_text": "<b>{<m>{ТОЛЬКО II · шаг 14 · Наступление}}\r\nБери от II · 13. Начало ветки у общего шага 40.\r\nДалее II · 15 (Attack Speed)."
+    },
+    {
+      "id": "attack_speed4",
+      "level_interval": [
+        0,
+        100
+      ],
+      "weapon_set": 2,
+      "additional_text": "<b>{<m>{ТОЛЬКО II · шаг 15 · Наступление}}\r\nБери от II · 14. Начало ветки у общего шага 40.\r\nДалее II · 16 (Attack Speed)."
+    },
+    {
+      "id": "attack_speed29",
+      "level_interval": [
+        0,
+        100
+      ],
+      "weapon_set": 2,
+      "additional_text": "<b>{<m>{ТОЛЬКО II · шаг 16 · Наступление}}\r\nБери от II · 15. Начало ветки у общего шага 40.\r\nДалее II · 17 (Mass Hysteria) от II · 15."
+    },
+    {
+      "id": "attack_speed33",
+      "level_interval": [
+        0,
+        100
+      ],
+      "weapon_set": 2,
+      "additional_text": "<b>{<m>{ТОЛЬКО II · шаг 17 · Наступление}}\r\nБери от II · 15. Начало ветки у общего шага 40.\r\nДля продолжения общего пути отключи выбор набора."
+    },
+    {
+      "id": "life_leech5_",
+      "level_interval": [
+        0,
+        100
+      ],
+      "weapon_set": 2,
+      "additional_text": "<b>{<m>{ТОЛЬКО II · шаг 18 · Наступление}}\r\nВыбери набор II и начни от общего шага 39. Для похищения здоровья на II.\r\nДалее II · 19 (Life Leech)."
+    },
+    {
+      "id": "life_leech3",
+      "level_interval": [
+        0,
+        100
+      ],
+      "weapon_set": 2,
+      "additional_text": "<b>{<m>{ТОЛЬКО II · шаг 19 · Наступление}}\r\nБери от II · 18. Начало ветки у общего шага 39.\r\nДалее II · 20 (Voracious)."
+    },
+    {
+      "id": "life_leech14",
+      "level_interval": [
+        0,
+        100
+      ],
+      "weapon_set": 2,
+      "additional_text": "<b>{<m>{ТОЛЬКО II · шаг 20 · Наступление}}\r\nБери от II · 19. Начало ветки у общего шага 39.\r\nДля продолжения общего пути отключи выбор набора."
+    },
+    {
+      "id": "armour_break28",
+      "level_interval": [
+        0,
+        100
+      ],
+      "additional_text": "<b>{<m>{ОБЩИЙ · шаг 84 · все наборы}}\r\nБери от общего шага 14.\r\nДалее общий шаг 85 (Physical Damage)."
+    },
+    {
+      "id": "armour_break29",
+      "level_interval": [
+        0,
+        100
+      ],
+      "additional_text": "<b>{<m>{ОБЩИЙ · шаг 85 · все наборы}}\r\nДалее общий шаг 86 (Cruel Methods)."
+    },
+    {
+      "id": "armour_break37",
+      "level_interval": [
+        0,
+        100
+      ],
+      "additional_text": "<b>{<m>{ОБЩИЙ · шаг 86 · все наборы}}\r\nДалее общий шаг 87 (Jewel Socket)."
+    },
+    {
+      "id": "jewel_slot1986",
+      "level_interval": [
+        0,
+        100
+      ],
+      "additional_text": "<b>{<m>{ОБЩИЙ · шаг 87 · все наборы}}\r\nГнездо бери общим очком. Проверь оставшиеся ветки I и II. Для шага 88 вернись к общему 10.\r\nДалее общий шаг 88 (Dual Wielding Speed) от общего шага 10."
+    },
+    {
+      "id": "two_handed7",
+      "level_interval": [
+        0,
+        100
+      ],
+      "weapon_set": 1,
+      "additional_text": "<b>{<m>{ТОЛЬКО I · шаг 18 · основная атака}}\r\nВыбери набор I и начни от общего шага 12. Для двуручного оружия в I.\r\nДалее I · 19 (Two Handed Damage)."
+    },
+    {
+      "id": "two_handed5_",
+      "level_interval": [
+        0,
+        100
+      ],
+      "weapon_set": 1,
+      "additional_text": "<b>{<m>{ТОЛЬКО I · шаг 19 · основная атака}}\r\nБери от I · 18. Начало ветки у общего шага 12.\r\nДалее I · 20 (Two Handed Damage)."
+    },
+    {
+      "id": "two_handed6",
+      "level_interval": [
+        0,
+        100
+      ],
+      "weapon_set": 1,
+      "additional_text": "<b>{<m>{ТОЛЬКО I · шаг 20 · основная атака}}\r\nБери от I · 19. Начало ветки у общего шага 12.\r\nДалее I · 21 (Two Handed Damage)."
+    },
+    {
+      "id": "two_handed20",
+      "level_interval": [
+        0,
+        100
+      ],
+      "weapon_set": 1,
+      "additional_text": "<b>{<m>{ТОЛЬКО I · шаг 21 · основная атака}}\r\nБери от I · 20. Начало ветки у общего шага 12.\r\nДалее I · 22 (Two Handed Damage)."
+    },
+    {
+      "id": "two_handed17",
+      "level_interval": [
+        0,
+        100
+      ],
+      "weapon_set": 1,
+      "additional_text": "<b>{<m>{ТОЛЬКО I · шаг 22 · основная атака}}\r\nБери от I · 21. Начало ветки у общего шага 12.\r\nДалее I · 23 (Overwhelm)."
+    },
+    {
+      "id": "two_handed18",
+      "level_interval": [
+        0,
+        100
+      ],
+      "weapon_set": 1,
+      "additional_text": "<b>{<m>{ТОЛЬКО I · шаг 23 · основная атака}}\r\nБери от I · 22. Начало ветки у общего шага 12.\r\nДля продолжения общего пути отключи выбор набора."
+    },
+    {
+      "id": "duelist84",
+      "level_interval": [
+        0,
+        100
+      ],
+      "weapon_set": 2,
+      "additional_text": "<b>{<m>{ТОЛЬКО II · шаг 21 · Наступление}}\r\nВыбери набор II и начни от общего шага 11. Чтобы парирование на цели длилось дольше.\r\nДалее II · 22 (Full Counter)."
+    },
+    {
+      "id": "duelist50",
+      "level_interval": [
+        0,
+        100
+      ],
+      "weapon_set": 2,
+      "additional_text": "<b>{<m>{ТОЛЬКО II · шаг 22 · Наступление}}\r\nБери от II · 21. Начало ветки у общего шага 11.\r\nДалее II · 23 (Parry Debuff Duration)."
+    },
+    {
+      "id": "duelist81",
+      "level_interval": [
+        0,
+        100
+      ],
+      "weapon_set": 2,
+      "additional_text": "<b>{<m>{ТОЛЬКО II · шаг 23 · Наступление}}\r\nБери от II · 22. Начало ветки у общего шага 11.\r\nДля продолжения общего пути отключи выбор набора."
+    },
+    {
+      "id": "dexterity69",
+      "level_interval": [
+        0,
+        100
+      ],
+      "weapon_set": 1,
+      "additional_text": "<b>{<m>{ТОЛЬКО I · шаг 24 · сила · основная атака}}\r\nВыбери набор I и начни от общего шага 10. Для силы и урона ближнего боя в I.\r\nДалее I · 25 (Melee Damage)."
+    },
+    {
+      "id": "melee23_",
+      "level_interval": [
+        0,
+        100
+      ],
+      "weapon_set": 1,
+      "additional_text": "<b>{<m>{ТОЛЬКО I · шаг 25 · основная атака}}\r\nБери от I · 24. Начало ветки у общего шага 10.\r\nДалее I · 26 (Melee Damage)."
+    },
+    {
+      "id": "melee24_",
+      "level_interval": [
+        0,
+        100
+      ],
+      "weapon_set": 1,
+      "additional_text": "<b>{<m>{ТОЛЬКО I · шаг 26 · основная атака}}\r\nБери от I · 25. Начало ветки у общего шага 10.\r\nДалее I · 27 (Heavy Weaponry)."
+    },
+    {
+      "id": "melee37_",
+      "level_interval": [
+        0,
+        100
+      ],
+      "weapon_set": 1,
+      "additional_text": "<b>{<m>{ТОЛЬКО I · шаг 27 · основная атака}}\r\nБери от I · 26. Начало ветки у общего шага 10.\r\nДля продолжения общего пути отключи выбор набора."
+    },
+    {
+      "id": "cooldowns2",
+      "level_interval": [
+        0,
+        100
+      ],
+      "weapon_set": 2,
+      "additional_text": "<b>{<m>{ТОЛЬКО II · шаг 24 · Наступление}}\r\nВыбери набор II и начни от общего шага 10. Для усиления парирования на II. У Дуэлянта здесь Combatant.\r\nДалее II · 25 (Combatant)."
+    },
+    {
+      "id": "cooldowns20",
+      "level_interval": [
+        0,
+        100
+      ],
+      "weapon_set": 2,
+      "additional_text": "<b>{<m>{ТОЛЬКО II · шаг 25 · Наступление}}\r\nБери от II · 24. Начало ветки у общего шага 10.\r\nДалее II · 26 (Block and Parry Debuff Magnitude)."
+    },
+    {
+      "id": "cooldowns1",
+      "level_interval": [
+        0,
+        100
+      ],
+      "weapon_set": 2,
+      "additional_text": "<b>{<m>{ТОЛЬКО II · шаг 26 · Наступление}}\r\nБери от II · 25. Начало ветки у общего шага 10.\r\nДля продолжения общего пути отключи выбор набора."
+    },
+    {
+      "id": "dual_wielding7",
+      "level_interval": [
+        0,
+        100
+      ],
+      "additional_text": "<b>{<m>{ОБЩИЙ · шаг 88 · все наборы}}\r\nБери от общего шага 10.\r\nДалее общий шаг 89 (Dual Wielding Speed)."
+    },
+    {
+      "id": "dual_wielding6_",
+      "level_interval": [
+        0,
+        100
+      ],
+      "additional_text": "<b>{<m>{ОБЩИЙ · шаг 89 · все наборы}}\r\nДалее общий шаг 90 (Dual Wielding Damage)."
+    },
+    {
+      "id": "dual_wielding5",
+      "level_interval": [
+        0,
+        100
+      ],
+      "additional_text": "<b>{<m>{ОБЩИЙ · шаг 90 · все наборы}}\r\nДалее общий шаг 91 (Dual Wielding Speed)."
+    },
+    {
+      "id": "dual_wielding9",
+      "level_interval": [
+        0,
+        100
+      ],
+      "additional_text": "<b>{<m>{ОБЩИЙ · шаг 91 · все наборы}}\r\nДалее общий шаг 92 (Blade Flurry)."
+    },
+    {
+      "id": "dual_wielding8",
+      "level_interval": [
+        0,
+        100
+      ],
+      "additional_text": "<b>{<m>{ОБЩИЙ · шаг 92 · все наборы}}\r\nКонец общего пути. Проверь ветки нужных наборов. Очки восхождения трать по мере получения, начиная с пути к Manifold Master."
+    },
+    {
+      "id": "AscendancyDuelist1Style1Choice1Small2",
+      "level_interval": [
+        0,
+        100
+      ],
+      "additional_text": "<b>{<m>{ВОСХОЖДЕНИЕ · После Manifold Master}}\r\nВозьми малый узел брони и уклонения по пути к Formative Years."
+    },
+    {
+      "id": "AscendancyDuelist1StyleSelection1",
+      "level_interval": [
+        0,
+        100
+      ],
+      "additional_text": "<b>{<m>{ВОСХОЖДЕНИЕ · Formative Years}}\r\nВыбери Pit Fighter для Крови арены."
+    },
+    {
+      "id": "AscendancyDuelist1Style1Choice2Small2",
+      "level_interval": [
+        0,
+        100
+      ],
+      "additional_text": "<b>{<m>{ВОСХОЖДЕНИЕ · После Manifold Master}}\r\nВозьми малый узел брони и уклонения по пути к Defensive Styles."
+    },
+    {
+      "id": "AscendancyDuelist1Style3Choice2Notable3",
+      "level_interval": [
+        0,
+        100
+      ],
+      "additional_text": "<b>{<m>{ВОСХОЖДЕНИЕ · Defensive Styles}}\r\nВыбери Abundance. Похищение здоровья может превысить максимум здоровья. При полном здоровье объём похищения на 80% меньше."
+    },
+    {
+      "id": "AscendancyDuelist1Style1Choice2Small1",
+      "level_interval": [
+        0,
+        100
+      ],
+      "additional_text": "<b>{<m>{ВОСХОЖДЕНИЕ · После Manifold Master}}\r\nВозьми урон атак по пути к Traditions of Combat."
+    },
+    {
+      "id": "AscendancyDuelist1StyleSelection3",
+      "level_interval": [
+        0,
+        100
+      ],
+      "additional_text": "<b>{<m>{ВОСХОЖДЕНИЕ · Traditions of Combat}}\r\nВыбор культуры общий для всех наборов. Вариант с +200 здоровья и уроном от расхода здоровья — Karui Artefacts."
+    },
+    {
+      "id": "AscendancyDuelist1Style3Choice1Notable1",
+      "level_interval": [
+        0,
+        100
+      ],
+      "additional_text": "<b>{<m>{ВОСХОЖДЕНИЕ · Выбор культуры}}\r\nЭкспорт указывает Vaal Artefacts со снижением требований оружия. Для варианта с +200 здоровья выбери Karui Artefacts в Traditions of Combat. Характеристики для камней добери предметами."
+    },
+    {
+      "id": "AscendancyDuelist1Style1Choice1Small3",
+      "level_interval": [
+        0,
+        100
+      ],
+      "additional_text": "<b>{<m>{ВОСХОЖДЕНИЕ · Первое очко}}\r\nСразу после первого испытания возьми этот малый узел. Следом бери Manifold Master. Ждать конца общего дерева не нужно."
+    },
+    {
+      "id": "AscendancyDuelist1ThreeWeaponSetsNode_",
+      "level_interval": [
+        0,
+        100
+      ],
+      "additional_text": "<b>{<m>{ВОСХОЖДЕНИЕ · Второе очко · Manifold Master}}\r\nОткрывает III и по одному бесплатному мастерству на набор. I — Conviction, II — Determination, III — Ruin. Шесть обычных очков становятся очками наборов. Требования оружия ниже на 20%. Для Потрошения 11 нужны 41 силы и 41 ловкости."
+    },
+    {
+      "id": "AscendancyDuelist1Style3Choice2Notable2",
+      "level_interval": [
+        0,
+        100
+      ],
+      "weapon_set": 2,
+      "additional_text": "<b>{<m>{ТОЛЬКО II · мастерство Determination}}\r\nПосле Manifold Master выбери бесплатно для набора II. Ждать конца ветки и тратить обычное очко не нужно."
+    },
+    {
+      "id": "AscendancyDuelist1Style3Choice3Notable3",
+      "level_interval": [
+        0,
+        100
+      ],
+      "weapon_set": 1,
+      "additional_text": "<b>{<m>{ТОЛЬКО I · мастерство Conviction}}\r\nПосле Manifold Master выбери бесплатно для набора I. Ждать конца ветки и тратить обычное очко не нужно."
+    },
+    {
+      "id": "warcries29",
+      "level_interval": [
+        0,
+        100
+      ],
+      "weapon_set": 3,
+      "additional_text": "<b>{<m>{ТОЛЬКО III · шаг 1 · Шёпот проклятых}}\r\nВыбери набор III и начни от общего шага 72. После Manifold Master, когда клич назначен на III. Ускоряет клич и его восстановление.\r\nДалее III · 2 (Warcry Speed)."
+    },
+    {
+      "id": "warcries35",
+      "level_interval": [
+        0,
+        100
+      ],
+      "weapon_set": 3,
+      "additional_text": "<b>{<m>{ТОЛЬКО III · шаг 2 · Шёпот проклятых}}\r\nБери от III · 1. Начало ветки у общего шага 72.\r\nДалее III · 3 (Warcry Speed)."
+    },
+    {
+      "id": "warcries37",
+      "level_interval": [
+        0,
+        100
+      ],
+      "weapon_set": 3,
+      "additional_text": "<b>{<m>{ТОЛЬКО III · шаг 3 · Шёпот проклятых}}\r\nБери от III · 2. Начало ветки у общего шага 72.\r\nДалее III · 4 (Urgent Call)."
+    },
+    {
+      "id": "warcries34",
+      "level_interval": [
+        0,
+        100
+      ],
+      "weapon_set": 3,
+      "additional_text": "<b>{<m>{ТОЛЬКО III · шаг 4 · Шёпот проклятых}}\r\nБери от III · 3. Начало ветки у общего шага 72.\r\nВерни общий режим. Для III · 5 дойди до общего шага 74."
+    },
+    {
+      "id": "strength69",
+      "level_interval": [
+        0,
+        100
+      ],
+      "weapon_set": 3,
+      "additional_text": "<b>{<m>{ТОЛЬКО III · шаг 5 · сила · Шёпот проклятых}}\r\nВыбери набор III и начни от общего шага 74. Для урона усиленных атак и учёта угрозы.\r\nДалее III · 6 (сила)."
+    },
+    {
+      "id": "attributes71",
+      "level_interval": [
+        0,
+        100
+      ],
+      "weapon_set": 3,
+      "additional_text": "<b>{<m>{ТОЛЬКО III · шаг 6 · сила · Шёпот проклятых}}\r\nБери от III · 5. Начало ветки у общего шага 74.\r\nДалее III · 7 (сила)."
+    },
+    {
+      "id": "strength67",
+      "level_interval": [
+        0,
+        100
+      ],
+      "weapon_set": 3,
+      "additional_text": "<b>{<m>{ТОЛЬКО III · шаг 7 · сила · Шёпот проклятых}}\r\nБери от III · 6. Начало ветки у общего шага 74.\r\nДалее III · 8 (Empowered Attack Damage)."
+    },
+    {
+      "id": "warcries9",
+      "level_interval": [
+        0,
+        100
+      ],
+      "weapon_set": 3,
+      "additional_text": "<b>{<m>{ТОЛЬКО III · шаг 8 · Шёпот проклятых}}\r\nБери от III · 7. Начало ветки у общего шага 74.\r\nДалее III · 9 (Empowered Attack Damage)."
+    },
+    {
+      "id": "warcries7_",
+      "level_interval": [
+        0,
+        100
+      ],
+      "weapon_set": 3,
+      "additional_text": "<b>{<m>{ТОЛЬКО III · шаг 9 · Шёпот проклятых}}\r\nБери от III · 8. Начало ветки у общего шага 74.\r\nДалее III · 10 (Empowered Attack Damage)."
+    },
+    {
+      "id": "warcries8",
+      "level_interval": [
+        0,
+        100
+      ],
+      "weapon_set": 3,
+      "additional_text": "<b>{<m>{ТОЛЬКО III · шаг 10 · Шёпот проклятых}}\r\nБери от III · 9. Начало ветки у общего шага 74.\r\nДалее III · 11 (Vocal Empowerment)."
+    },
+    {
+      "id": "warcries12",
+      "level_interval": [
+        0,
+        100
+      ],
+      "weapon_set": 3,
+      "additional_text": "<b>{<m>{ТОЛЬКО III · шаг 11 · Шёпот проклятых}}\r\nБери от III · 10. Начало ветки у общего шага 74.\r\nДалее III · 12 (сила) от III · 6."
+    },
+    {
+      "id": "strength65_",
+      "level_interval": [
+        0,
+        100
+      ],
+      "weapon_set": 3,
+      "additional_text": "<b>{<m>{ТОЛЬКО III · шаг 12 · сила · Шёпот проклятых}}\r\nБери от III · 6. Начало ветки у общего шага 74.\r\nДалее III · 13 (сила)."
+    },
+    {
+      "id": "strength64",
+      "level_interval": [
+        0,
+        100
+      ],
+      "weapon_set": 3,
+      "additional_text": "<b>{<m>{ТОЛЬКО III · шаг 13 · сила · Шёпот проклятых}}\r\nБери от III · 12. Начало ветки у общего шага 74.\r\nДалее III · 14 (Empowered Attack Damage and Power Counted)."
+    },
+    {
+      "id": "warcries38",
+      "level_interval": [
+        0,
+        100
+      ],
+      "weapon_set": 3,
+      "additional_text": "<b>{<m>{ТОЛЬКО III · шаг 14 · Шёпот проклятых}}\r\nБери от III · 13. Начало ветки у общего шага 74.\r\nДалее III · 15 (Empowered Attack Damage)."
+    },
+    {
+      "id": "warcries48",
+      "level_interval": [
+        0,
+        100
+      ],
+      "weapon_set": 3,
+      "additional_text": "<b>{<m>{ТОЛЬКО III · шаг 15 · Шёпот проклятых}}\r\nБери от III · 14. Начало ветки у общего шага 74.\r\nДалее III · 16 (Inherited Strength)."
+    },
+    {
+      "id": "warcries49",
+      "level_interval": [
+        0,
+        100
+      ],
+      "weapon_set": 3,
+      "additional_text": "<b>{<m>{ТОЛЬКО III · шаг 16 · Шёпот проклятых}}\r\nБери от III · 15. Начало ветки у общего шага 74.\r\nДалее III · 17 (Empowered Attack Damage and Power Counted) от III · 14."
+    },
+    {
+      "id": "warcries36",
+      "level_interval": [
+        0,
+        100
+      ],
+      "weapon_set": 3,
+      "additional_text": "<b>{<m>{ТОЛЬКО III · шаг 17 · Шёпот проклятых}}\r\nБери от III · 14. Начало ветки у общего шага 74.\r\nДалее III · 18 (Roaring Cries)."
+    },
+    {
+      "id": "warcries39",
+      "level_interval": [
+        0,
+        100
+      ],
+      "weapon_set": 3,
+      "additional_text": "<b>{<m>{ТОЛЬКО III · шаг 18 · Шёпот проклятых}}\r\nБери от III · 17. Начало ветки у общего шага 74.\r\nДля продолжения общего пути отключи выбор набора."
+    },
+    {
+      "id": "attributes59_",
+      "level_interval": [
+        0,
+        100
+      ],
+      "weapon_set": 3,
+      "additional_text": "<b>{<m>{ТОЛЬКО III · шаг 19 · сила · Шёпот проклятых}}\r\nВыбери набор III и начни от общего шага 41. Отдельный путь для клича на III после Manifold Master. Доступен и до III · 1, если уже взят общий шаг 41.\r\nДалее III · 20 (сила)."
+    },
+    {
+      "id": "strength75",
+      "level_interval": [
+        0,
+        100
+      ],
+      "weapon_set": 3,
+      "additional_text": "<b>{<m>{ТОЛЬКО III · шаг 20 · сила · Шёпот проклятых}}\r\nБери от III · 19. Начало ветки у общего шага 41.\r\nДалее III · 21 (сила)."
+    },
+    {
+      "id": "attributes82",
+      "level_interval": [
+        0,
+        100
+      ],
+      "weapon_set": 3,
+      "additional_text": "<b>{<m>{ТОЛЬКО III · шаг 21 · сила · Шёпот проклятых}}\r\nБери от III · 20. Начало ветки у общего шага 41.\r\nДалее III · 22 (Warcry Cooldown)."
+    },
+    {
+      "id": "warcries5",
+      "level_interval": [
+        0,
+        100
+      ],
+      "weapon_set": 3,
+      "additional_text": "<b>{<m>{ТОЛЬКО III · шаг 22 · Шёпот проклятых}}\r\nБери от III · 21. Начало ветки у общего шага 41.\r\nДалее III · 23 (Empowered Attack Damage)."
+    },
+    {
+      "id": "warcries6",
+      "level_interval": [
+        0,
+        100
+      ],
+      "weapon_set": 3,
+      "additional_text": "<b>{<m>{ТОЛЬКО III · шаг 23 · Шёпот проклятых}}\r\nБери от III · 22. Начало ветки у общего шага 41.\r\nДалее III · 24 (Bravado)."
+    },
+    {
+      "id": "warcries16",
+      "level_interval": [
+        0,
+        100
+      ],
+      "weapon_set": 3,
+      "additional_text": "<b>{<m>{ТОЛЬКО III · шаг 24 · Шёпот проклятых}}\r\nБери от III · 23. Начало ветки у общего шага 41.\r\nДалее III · 25 (Warcry Cooldown) от III · 21."
+    },
+    {
+      "id": "warcries52",
+      "level_interval": [
+        0,
+        100
+      ],
+      "weapon_set": 3,
+      "additional_text": "<b>{<m>{ТОЛЬКО III · шаг 25 · Шёпот проклятых}}\r\nБери от III · 21. Начало ветки у общего шага 41.\r\nДалее III · 26 (Warcry Speed)."
+    },
+    {
+      "id": "warcries30",
+      "level_interval": [
+        0,
+        100
+      ],
+      "weapon_set": 3,
+      "additional_text": "<b>{<m>{ТОЛЬКО III · шаг 26 · Шёпот проклятых}}\r\nБери от III · 25. Начало ветки у общего шага 41.\r\nДалее III · 27 (Escalation)."
+    },
+    {
+      "id": "warcries53",
+      "level_interval": [
+        0,
+        100
+      ],
+      "weapon_set": 3,
+      "additional_text": "<b>{<m>{ТОЛЬКО III · шаг 27 · Шёпот проклятых}}\r\nБери от III · 26. Начало ветки у общего шага 41.\r\nДля продолжения общего пути отключи выбор набора."
+    },
+    {
+      "id": "AscendancyDuelist1Style1Choice1Notable2",
+      "level_interval": [
+        0,
+        100
+      ],
+      "weapon_set": 3,
+      "additional_text": "<b>{<m>{ТОЛЬКО III · мастерство Ruin}}\r\nПосле Manifold Master выбери бесплатно для набора III. Ждать конца ветки и тратить обычное очко не нужно."
+    }
+  ],
+  "skills": [
+    {
+      "id": "Metadata/Items/Gems/SkillGemBloodiedBlade",
+      "level_interval": [
+        1,
+        42
+      ],
+      "additional_text": "<b>{<m>{Камень 1 на уровнях персонажа 1–42}}\r\n4 силы / 4 ловкости. Удерживай кнопку до Ready Stance и нажми Sword Slash или Perforate. Попадание по Parried или расход Frenzy даёт Blood Stance, если удерживать кнопку. Первый приоритет поддержки — Rapid Attacks I, второй — Rage I.",
+      "support_skills": [
+        {
+          "id": "Metadata/Items/Gems/SupportGemMartialTempo",
+          "level_interval": [
+            1,
+            42
+          ],
+          "additional_text": "Тир 1, +5 к суммарному требованию ловкости."
+        },
+        {
+          "id": "Metadata/Items/Gems/SupportGemRage",
+          "level_interval": [
+            1,
+            42
+          ],
+          "additional_text": "Тир 1, +5 к суммарному требованию силы."
+        }
+      ]
+    },
+    {
+      "id": "Metadata/Items/Gem/SkillGemPlayerDefaultSwordShield",
+      "level_interval": [
+        1,
+        42
+      ],
+      "additional_text": "<b>{<m>{Встроенная атака от меча со щитом}}\r\nКамень не вырезается. Атакуй из Ready Stance после Bloodied Blade. С 14-го уровня это запасная атака без расхода маны. Те же поддержки подходят варианту с двумя мечами.",
+      "support_skills": [
+        {
+          "id": "Metadata/Items/Gems/SupportGemBrutality",
+          "level_interval": [
+            1,
+            42
+          ],
+          "additional_text": "Тир 1. При дефиците силы приоритет у Rage I и Open Wound."
+        },
+        {
+          "id": "Metadata/Items/Gems/SupportGemVampirism",
+          "level_interval": [
+            1,
+            42
+          ],
+          "additional_text": "Тир 1. Дополнительная поддержка после основных связок."
+        }
+      ]
+    },
+    {
+      "id": "Metadata/Items/Gem/SkillGemRake",
+      "level_interval": [
+        6,
+        13
+      ],
+      "additional_text": "<b>{<m>{Камень 3, дополнительно на уровнях 6–13}}\r\n14 ловкости и копьё в комплекте 2. Для зачистки по схеме гайда. На 14-м переставь Open Wound в Perforate, а для зачистки используй меч.",
+      "support_skills": [
+        {
+          "id": "Metadata/Items/Gems/SupportGemOpenWound",
+          "level_interval": [
+            6,
+            13
+          ],
+          "additional_text": "Тир 1. Переставляется в Perforate на 14-м уровне."
+        }
+      ]
+    },
+    {
+      "id": "Metadata/Items/Gems/SkillGemIntimidate",
+      "level_interval": [
+        6,
+        42
+      ],
+      "additional_text": "<b>{<m>{Камень 3 на уровнях 6–42}}\r\n9 силы / 9 ловкости. Вырежи, когда есть свободная заготовка 3. Используй перед связкой с Perforate против редких врагов и боссов."
+    },
+    {
+      "id": "Metadata/Items/Gems/SkillGemPerforate",
+      "level_interval": [
+        14,
+        42
+      ],
+      "additional_text": "<b>{<m>{Основная атака с уровня 14}}\r\n14: камень 5 (17 силы / 17 ловкости)\r\n18: камень 6 (20 силы / 20 ловкости)\r\n22: камень 7 (24 силы / 24 ловкости)\r\n26: камень 8 (28 силы / 28 ловкости)\r\n31: камень 9 (32 силы / 32 ловкости)\r\n36: камень 10 (37 силы / 37 ловкости)\r\n\r\nНа 41–42 оставь камень 10: первую заготовку умения 11 сохрани для Eviscerate. Если нужного уровня заготовки или характеристик пока нет, играй с текущим камнем.\r\nУдерживай Bloodied Blade и нажимай Perforate в стойке, чтобы сразу выполнить финальный удар.",
+      "support_skills": [
+        {
+          "id": "Metadata/Items/Gems/SupportGemOpenWound",
+          "level_interval": [
+            14,
+            42
+          ],
+          "additional_text": "Тир 1, +5 к суммарному требованию силы. Перенеси из Rake, если уже есть."
+        },
+        {
+          "id": "Metadata/Items/Gem/SupportGemSwiftAffliction",
+          "level_interval": [
+            14,
+            42
+          ],
+          "additional_text": "Тир 1, +5 к суммарному требованию ловкости."
+        }
+      ]
+    },
+    {
+      "id": "Metadata/Items/Gems/SkillGemBloodRage",
+      "level_interval": [
+        22,
+        100
+      ],
+      "additional_text": "<b>{<m>{Камень 7 с уровня 22}}\r\n24 силы / 24 ловкости. В меню огранки ищи среди умений копья. Превращает накопленный Rage в заряды Frenzy. Используй перед Bloodied Blade для Blood Stance или перед Eviscerate, если готовишь переход."
+    },
+    {
+      "id": "Metadata/Items/Gems/SkillGemAscendancyBloodOfTheArena",
+      "level_interval": [
+        43,
+        100
+      ],
+      "support_skills": [
+        {
+          "id": "Metadata/Items/Gems/SupportGemPrecision",
+          "level_interval": [
+            43,
+            100
+          ]
+        }
+      ],
+      "additional_text": "<b>{<m>{Kip_ochka}}\r\nЦелевое умение исходного билда."
+    },
+    {
+      "id": "Metadata/Items/Gem/SkillGemShieldBlock",
+      "level_interval": [
+        43,
+        100
+      ],
+      "additional_text": "<b>{<m>{Kip_ochka}}\r\nЦелевое умение исходного билда."
+    },
+    {
+      "id": "Metadata/Items/Gems/SkillGemEviscerate",
+      "level_interval": [
+        41,
+        100
+      ],
+      "support_skills": [
+        {
+          "id": "Metadata/Items/Gems/SupportGemBrutality",
+          "level_interval": [
+            41,
+            42
+          ],
+          "additional_text": "Тир 1. При пробе Eviscerate можно переставить из Sword Slash."
+        },
+        {
+          "id": "Metadata/Items/Gems/SupportGemVampirism",
+          "level_interval": [
+            41,
+            42
+          ],
+          "additional_text": "Тир 1. При пробе Eviscerate можно переставить из Sword Slash."
+        },
+        {
+          "id": "Metadata/Items/Gems/SupportGemMomentum",
+          "level_interval": [
+            43,
+            100
+          ]
+        },
+        {
+          "id": "Metadata/Items/Gems/SupportGemCloseCombatTwo",
+          "level_interval": [
+            43,
+            100
+          ]
+        },
+        {
+          "id": "Metadata/Items/Gem/SupportGemHeft",
+          "level_interval": [
+            43,
+            100
+          ]
+        },
+        {
+          "id": "Metadata/Items/Gems/SupportGemSilasHunger",
+          "level_interval": [
+            43,
+            100
+          ]
+        },
+        {
+          "id": "Metadata/Items/Gems/SupportGemAtaluiBloodletting",
+          "level_interval": [
+            43,
+            100
+          ]
+        }
+      ],
+      "additional_text": "<b>{<m>{Kip_ochka}}\r\nКамень 11: 41 силы / 41 ловкости, меч и минимум 1 заряд Frenzy. На 41–42 проверь связку и оставь Perforate как запасную атаку. Для зарядов используй добивание через Rending Dash или Blood Rage с накопленным Rage. На боссе без мелких врагов можно оставить Bloodied Blade с Rage I для набора Rage. После перехода поддержки исходного билда добавляй по мере получения."
+    },
+    {
+      "id": "Metadata/Items/Gem/SkillGemBerserk",
+      "level_interval": [
+        58,
+        100
+      ],
+      "support_skills": [
+        {
+          "id": "Metadata/Items/Gem/SupportGemUhtredsExodus",
+          "level_interval": [
+            58,
+            100
+          ]
+        }
+      ],
+      "additional_text": "<b>{<m>{Kip_ochka}}\r\nМинимальный камень 14: 103 силы. Проверь запас духа."
+    },
+    {
+      "id": "Metadata/Items/Gems/SkillGemWhispersOfTheDamned",
+      "level_interval": [
+        43,
+        100
+      ],
+      "support_skills": [
+        {
+          "id": "Metadata/Items/Gems/SupportGemReprieve",
+          "level_interval": [
+            43,
+            100
+          ]
+        },
+        {
+          "id": "Metadata/Items/Gem/SupportGemRagingCry",
+          "level_interval": [
+            43,
+            100
+          ]
+        },
+        {
+          "id": "Metadata/Items/Gems/SupportGemEchoingCry",
+          "level_interval": [
+            43,
+            100
+          ]
+        },
+        {
+          "id": "Metadata/Items/Gem/SupportGemTireless",
+          "level_interval": [
+            43,
+            100
+          ]
+        },
+        {
+          "id": "Metadata/Items/Gems/SupportGemMagnifiedEffectTwo",
+          "level_interval": [
+            43,
+            100
+          ]
+        }
+      ],
+      "additional_text": "<b>{<m>{Kip_ochka}}\r\nЦелевая связка после прокачки. Минимальный камень 5 требует 17 интеллекта и 17 ловкости."
+    },
+    {
+      "id": "Metadata/Items/Gem/SkillGemScavengedPlating",
+      "level_interval": [
+        43,
+        100
+      ],
+      "support_skills": [
+        {
+          "id": "Metadata/Items/Gems/SupportGemPersistenceTwo",
+          "level_interval": [
+            43,
+            100
+          ]
+        },
+        {
+          "id": "Metadata/Items/Gems/SupportGemPhysicalMastery",
+          "level_interval": [
+            43,
+            100
+          ]
+        },
+        {
+          "id": "Metadata/Items/Gem/SupportGemUhtredsAugury",
+          "level_interval": [
+            43,
+            100
+          ]
+        }
+      ],
+      "additional_text": "<b>{<m>{Kip_ochka}}\r\nЦелевая связка после прокачки. Минимальный камень 4 требует 21 силы. Проверь запас духа перед включением."
+    },
+    {
+      "id": "Metadata/Items/Gems/SkillGemSandblast",
+      "level_interval": [
+        52,
+        100
+      ],
+      "support_skills": [
+        {
+          "id": "Metadata/Items/Gems/SupportGemErodingSands",
+          "level_interval": [
+            52,
+            100
+          ]
+        },
+        {
+          "id": "Metadata/Items/Gem/SupportGemArmourExplosion",
+          "level_interval": [
+            52,
+            100
+          ]
+        },
+        {
+          "id": "Metadata/Items/Gems/SupportGemMagnifiedEffectTwo",
+          "level_interval": [
+            52,
+            100
+          ]
+        },
+        {
+          "id": "Metadata/Items/Gems/SupportGemUruksSmelting",
+          "level_interval": [
+            52,
+            100
+          ]
+        },
+        {
+          "id": "Metadata/Items/Gem/SupportGemZerphisLegacy",
+          "level_interval": [
+            52,
+            100
+          ]
+        }
+      ],
+      "additional_text": "<b>{<m>{Kip_ochka}}\r\nМинимальный камень 13: 51 силы / 51 ловкости."
+    },
+    {
+      "id": "Metadata/Items/Gem/SkillGemHeraldOfBlood",
+      "level_interval": [
+        10,
+        100
+      ],
+      "support_skills": [
+        {
+          "id": "Metadata/Items/Gems/SupportGemMagnifiedEffectTwo",
+          "level_interval": [
+            43,
+            100
+          ]
+        },
+        {
+          "id": "Metadata/Items/Gems/SupportGemExecuteTwo",
+          "level_interval": [
+            43,
+            100
+          ]
+        },
+        {
+          "id": "Metadata/Items/Gems/SupportGemOverpowerTwo",
+          "level_interval": [
+            43,
+            100
+          ]
+        },
+        {
+          "id": "Metadata/Items/Gems/SupportGemLifeThiefThree",
+          "level_interval": [
+            43,
+            100
+          ]
+        }
+      ],
+      "additional_text": "<b>{<m>{Kip_ochka}}\r\n30 духа. Включи на комплекте, где используешь Perforate. Вырежи после получения первого неогранённого камня духа и запаса духа.\r\n10: камень 4 (13 силы / 13 ловкости)\r\n14: камень 5 (17 силы / 17 ловкости)\r\n18: камень 6 (20 силы / 20 ловкости)\r\n22: камень 7 (24 силы / 24 ловкости)\r\n26: камень 8 (28 силы / 28 ловкости)\r\n31: камень 9 (32 силы / 32 ловкости)\r\n36: камень 10 (37 силы / 37 ловкости)\r\nНа 41–42 оставь камень 10. Если нет заготовки нужного уровня или характеристик, оставь текущий."
+    },
+    {
+      "id": "Metadata/Items/Gems/SkillGemEngage",
+      "level_interval": [
+        10,
+        100
+      ],
+      "support_skills": [
+        {
+          "id": "Metadata/Items/Gems/SupportGemMartialTempoTwo",
+          "level_interval": [
+            43,
+            100
+          ]
+        },
+        {
+          "id": "Metadata/Items/Gems/SupportGemRageThree",
+          "level_interval": [
+            43,
+            100
+          ]
+        },
+        {
+          "id": "Metadata/Items/Gems/SupportGemProfusionTwo",
+          "level_interval": [
+            43,
+            100
+          ]
+        },
+        {
+          "id": "Metadata/Items/Gems/SupportGemAncestralAdvantage",
+          "level_interval": [
+            43,
+            100
+          ]
+        },
+        {
+          "id": "Metadata/Items/Gem/SupportGemAncestralCallTwo",
+          "level_interval": [
+            43,
+            100
+          ]
+        }
+      ],
+      "additional_text": "<b>{<m>{Kip_ochka}}\r\nВ кампании необязательно. Если во второй руке есть Greentusk, камень 1 (4 силы / 4 ловкости) позволяет накладывать Parried попаданием Engage. Поддержки целевой версии добавляй после перехода."
+    },
+    {
+      "id": "Metadata/Items/Gem/SkillGemWarBanner",
+      "level_interval": [
+        10,
+        100
+      ],
+      "support_skills": [
+        {
+          "id": "Metadata/Items/Gems/SupportGemMagnifiedEffectTwo",
+          "level_interval": [
+            43,
+            100
+          ]
+        },
+        {
+          "id": "Metadata/Items/Gems/SupportGemPersistenceTwo",
+          "level_interval": [
+            43,
+            100
+          ]
+        },
+        {
+          "id": "Metadata/Items/Gem/SupportGemDaressosPassion",
+          "level_interval": [
+            43,
+            100
+          ]
+        },
+        {
+          "id": "Metadata/Items/Gems/SupportGemMobility",
+          "level_interval": [
+            43,
+            100
+          ]
+        }
+      ],
+      "additional_text": "<b>{<m>{Kip_ochka}}\r\nДополнительный камень 4: 13 силы / 13 ловкости. Добавь после второй заготовки духа при 60 духа для двух эффектов на одном комплекте. При 30 духа приоритет у Herald of Blood."
+    },
+    {
+      "id": "Metadata/Items/Gems/SkillGemRendingDash",
+      "level_interval": [
+        14,
+        100
+      ],
+      "support_skills": [
+        {
+          "id": "Metadata/Items/Gems/SupportGemMartialTempoTwo",
+          "level_interval": [
+            43,
+            100
+          ]
+        },
+        {
+          "id": "Metadata/Items/Gems/SupportGemDismemberTwo",
+          "level_interval": [
+            43,
+            100
+          ]
+        },
+        {
+          "id": "Metadata/Items/Gems/SupportGemIngenuityTwo",
+          "level_interval": [
+            43,
+            100
+          ]
+        }
+      ],
+      "additional_text": "<b>{<m>{Kip_ochka}}\r\nКамень 5: 17 силы / 17 ловкости. До 42-го держи на 5. Добивай подсвеченных врагов для зарядов Frenzy. При одной заготовке умения 5 сначала вырежи Perforate."
+    }
+  ],
+  "inventory_slots": [
+    {
+      "inventory_id": "Weapon1",
+      "level_interval": [
+        1,
+        76
+      ],
+      "additional_text": "<b>{<m>{Физический меч для кампании и перехода}}\r\nКомплект 1: одноручный меч с высоким физическим уроном. Приоритет: локальный % физического урона, плоский физический урон, затем скорость атаки. Примеры баз (уровень, сила/ловкость): Shortsword на старте, Broadsword (5, 8/9), Sanctuary Sword (10, 11/15), Sickle Sword (27, 24/33), Slaughter Blade (33, 29/39). Сравни физический урон с текущим мечом."
+    },
+    {
+      "inventory_id": "Offhand1",
+      "level_interval": [
+        1,
+        76
+      ],
+      "additional_text": "<b>{<m>{Вторая рука для кампании и перехода}}\r\nБаклер или тардж дают Parry. Можно взять второй одноручный меч с Parry. Если выпал Greentusk, попробуй его во второй руке с Engage (сам меч: уровень 10, 11 силы / 15 ловкости)."
+    },
+    {
+      "inventory_id": "Weapon2",
+      "level_interval": [
+        6,
+        13
+      ],
+      "additional_text": "<b>{<m>{Копьё для Rake}}\r\nОпционально, только для зачистки до Perforate. Проверь требования самого копья."
+    },
+    {
+      "inventory_id": "Boots1",
+      "level_interval": [
+        1,
+        42
+      ],
+      "additional_text": "<b>{<m>{Ботинки для кампании}}\r\nСкорость передвижения, жизнь, сопротивления."
+    },
+    {
+      "inventory_id": "Ring1",
+      "level_interval": [
+        1,
+        42
+      ],
+      "additional_text": "<b>{<m>{Кольцо для кампании}}\r\nДобери силу, ловкость и сопротивления. Для Perforate 5 нужно 17/17, для 10 — 37/37, для перехода на Eviscerate 11 — 41/41."
+    },
+    {
+      "inventory_id": "Ring2",
+      "level_interval": [
+        1,
+        42
+      ],
+      "additional_text": "<b>{<m>{Кольцо для кампании}}\r\nЖизнь, сопротивления, физический урон к атакам. При нехватке маны ищи похищение маны физическими атаками."
+    },
+    {
+      "inventory_id": "Amulet1",
+      "level_interval": [
+        1,
+        42
+      ],
+      "additional_text": "<b>{<m>{Амулет для кампании}}\r\nДобери силу и ловкость. Если это выгодно по экипировке, дух помогает включить War Banner вместе с Herald of Blood."
+    },
+    {
+      "inventory_id": "BodyArmour1",
+      "level_interval": [
+        1,
+        42
+      ],
+      "additional_text": "<b>{<m>{Нагрудник для кампании}}\r\nЖизнь, броня или броня с уклонением, сопротивления."
+    },
+    {
+      "inventory_id": "Weapon2",
+      "slot_x": 0,
+      "slot_y": 0,
+      "unique_name": "Greentusk",
+      "level_interval": [
+        43,
+        100
+      ],
+      "additional_text": "<rgb(175, 96, 37)>{<b>{<m>{Greentusk}}}\r\n\r\n<b>{<m>{Stat Priority}}\r\n-------------------\r\n<s>{1. Adds (8-12) to (14-20) Physical Damage (local)\r\n2. (10-15)% increased Attack Speed (local)\r\n3. +(10-20) to Dexterity\r\n4. Engage applies Parried on Hit while in Off-hand\n Hits do not remove the Parried Debuff while in your Main Hand\n All Hits count as Consuming the Parried Debuff while in your Main Hand (local)}"
+    },
+    {
+      "inventory_id": "Belt1",
+      "slot_x": 0,
+      "slot_y": 0,
+      "unique_name": "Ryslatha's Coil",
+      "level_interval": [
+        43,
+        100
+      ],
+      "additional_text": "<rgb(175, 96, 37)>{<b>{<m>{Ryslatha's Coil}}}\r\n\r\n<b>{<m>{Stat Priority}}\r\n-------------------\r\n<s>{1. +(80-100) to maximum Life\r\n2. (30-50)% increased Flask Life Recovery rate\r\n3. (30-40)% more maximum Physical Attack Damage\r\n4. 30% less minimum Physical Attack Damage}"
+    },
+    {
+      "inventory_id": "Offhand2",
+      "slot_x": 0,
+      "slot_y": 0,
+      "unique_name": "Greentusk",
+      "level_interval": [
+        43,
+        100
+      ],
+      "additional_text": "<rgb(175, 96, 37)>{<b>{<m>{Greentusk}}}\r\n\r\n<b>{<m>{Stat Priority}}\r\n-------------------\r\n<s>{1. Adds (8-12) to (14-20) Physical Damage (local)\r\n2. (10-15)% increased Attack Speed (local)\r\n3. +(10-20) to Dexterity\r\n4. Engage applies Parried on Hit while in Off-hand\n Hits do not remove the Parried Debuff while in your Main Hand\n All Hits count as Consuming the Parried Debuff while in your Main Hand (local)}"
+    },
+    {
+      "inventory_id": "Weapon1",
+      "slot_x": 0,
+      "slot_y": 0,
+      "level_interval": [
+        77,
+        100
+      ],
+      "additional_text": "Khanda (Str/Dex Base)\r\n\r\n<b>{<m>{Stat Priority}}\r\n-------------------\r\n<s>{1. #% increased Physical Damage (local)\r\n2. Adds # to # Physical Damage (local)\r\n3. # to Accuracy Rating (local)\r\n4. #% increased Attack Speed (local)\r\n5. # to Level of all Attack Skills\r\n6. Leeches #% of Physical Damage as Life (local)}\r\n\r\nДля двух Khanda нужен Giant's Blood и характеристики под оба меча."
+    },
+    {
+      "inventory_id": "Amulet1",
+      "slot_x": 0,
+      "slot_y": 0,
+      "level_interval": [
+        43,
+        100
+      ],
+      "additional_text": "Gold Amulet\r\n\r\n<b>{<m>{Stat Priority}}\r\n-------------------\r\n<s>{1. #% increased Armour\r\n2. #% increased maximum Energy Shield\r\n3. # to Level of all Melee Skills\r\n4. # to Intelligence\r\n5. #% to Fire Resistance\r\n6. #% increased Global Armour, Evasion and Energy Shield\r\n7. Allocates #}"
+    },
+    {
+      "inventory_id": "Boots1",
+      "slot_x": 0,
+      "slot_y": 0,
+      "level_interval": [
+        43,
+        100
+      ],
+      "additional_text": "<rgb(200, 103, 110)>{<b>{<m>{Ornate Greaves (Str Base)}}}\r\n\r\n<b>{<m>{Stat Priority}}\r\n-------------------\r\n<s>{1. #% increased Movement Speed\r\n2. # to Armour (local)\r\n3. #% increased Armour (local)\r\n4. #% to Cold Resistance\r\n5. #% of Armour also applies to Elemental Damage\r\n6. Immune to Chill}"
+    },
+    {
+      "inventory_id": "Helm1",
+      "slot_x": 0,
+      "slot_y": 0,
+      "level_interval": [
+        43,
+        100
+      ],
+      "additional_text": "<rgb(200, 103, 110)>{<b>{<m>{Warmonger Greathelm (Str Base)}}}\r\n\r\n<b>{<m>{Stat Priority}}\r\n-------------------\r\n<s>{1. # to Armour (local)\r\n2. #% increased Armour (local)\r\n3. # to maximum Life\r\n4. #% to Fire Resistance\r\n5. #% to Lightning Resistance\r\n6. #% of Armour also applies to Elemental Damage}"
+    },
+    {
+      "inventory_id": "Ring2",
+      "slot_x": 0,
+      "slot_y": 0,
+      "level_interval": [
+        43,
+        100
+      ],
+      "additional_text": "Ruby Ring\r\n\r\n<b>{<m>{Stat Priority}}\r\n-------------------\r\n<s>{1. Adds # to # Physical Damage to Attacks\r\n2. Adds # to # Lightning damage to Attacks\r\n3. # to maximum Life\r\n4. #% to all Elemental Resistances\r\n5. #% to Lightning Resistance\r\n6. #% to Lightning and Chaos Resistances}"
+    },
+    {
+      "inventory_id": "Trinket1",
+      "slot_x": 3,
+      "slot_y": 0,
+      "unique_name": "For Utopia",
+      "level_interval": [
+        43,
+        100
+      ],
+      "additional_text": "<rgb(175, 96, 37)>{<b>{<m>{For Utopia}}}\r\n\r\n<b>{<m>{Stat Priority}}\r\n-------------------\r\n<s>{1. Defend with 200% of Armour during effect (local)}"
+    },
+    {
+      "inventory_id": "Trinket1",
+      "slot_x": 2,
+      "slot_y": 0,
+      "unique_name": "Forsaken Bangle",
+      "level_interval": [
+        43,
+        100
+      ],
+      "additional_text": "<rgb(175, 96, 37)>{<b>{<m>{Forsaken Bangle}}}\r\n\r\n<b>{<m>{Stat Priority}}\r\n-------------------\r\n<s>{1. (12-31)% increased Duration (local)\r\n2. (39-61)% of Chaos damage you prevent when Hit Recouped as Life and Mana during effect (local)}"
+    },
+    {
+      "inventory_id": "Flask1",
+      "slot_x": 0,
+      "slot_y": 0,
+      "level_interval": [
+        43,
+        100
+      ],
+      "additional_text": "Ultimate Life Flask\r\n\r\n<b>{<m>{Stat Priority}}\r\n-------------------\r\n<s>{1. #% increased Amount Recovered (local)\r\n2. #% increased maximum Charges (local)}"
+    },
+    {
+      "inventory_id": "Flask1",
+      "slot_x": 1,
+      "slot_y": 0,
+      "unique_name": "Cradle of Blood",
+      "level_interval": [
+        43,
+        100
+      ],
+      "additional_text": "<rgb(175, 96, 37)>{<b>{<m>{Cradle of Blood}}}\r\n\r\n<b>{<m>{Stat Priority}}\r\n-------------------\r\n<s>{1. No Mana Recovery (local)\r\n2. Gains (2-5) Charges when you use a skill per 1% of maximum Life in that Skill's Upfront Cost (local)\r\n3. (200-400)% increased maximum Charges (local)\r\n4. Requires no charge to use (local)\r\n5. Consumes all charges when used to grant Bloodwell for (8-12) seconds (local)}"
+    },
+    {
+      "inventory_id": "Ring1",
+      "slot_x": 0,
+      "slot_y": 0,
+      "level_interval": [
+        43,
+        100
+      ],
+      "additional_text": "Topaz Ring\r\n\r\n<b>{<m>{Stat Priority}}\r\n-------------------\r\n<s>{1. #% increased Explicit Resistance Modifier magnitudes (local)\r\n2. Adds # to # Physical Damage to Attacks\r\n3. # to Accuracy Rating\r\n4. #% to Fire Resistance\r\n5. #% to Cold Resistance\r\n6. Leech #% of Physical Attack Damage as Mana}"
+    },
+    {
+      "inventory_id": "BodyArmour1",
+      "slot_x": 0,
+      "slot_y": 0,
+      "level_interval": [
+        43,
+        100
+      ],
+      "additional_text": "<rgb(200, 103, 110)>{<b>{<m>{Warlord Cuirass (Str Base)}}}\r\n\r\n<b>{<m>{Stat Priority}}\r\n-------------------\r\n<s>{1. # to Armour (local)\r\n2. #% increased Armour (local)\r\n3. # to maximum Life\r\n4. #% to Cold Resistance\r\n5. #% of Armour also applies to Elemental Damage\r\n6. # Life Regeneration per second}"
+    },
+    {
+      "inventory_id": "Gloves1",
+      "slot_x": 0,
+      "slot_y": 0,
+      "level_interval": [
+        43,
+        100
+      ],
+      "additional_text": "<rgb(200, 103, 110)>{<b>{<m>{Vaal Mitts (Str Base)}}}\r\n\r\n<b>{<m>{Stat Priority}}\r\n-------------------\r\n<s>{1. Adds # to # Physical Damage to Attacks\r\n2. # to maximum Life\r\n3. # to maximum Mana\r\n4. # to Level of all Melee Skills\r\n5. # to Dexterity\r\n6. #% of Armour also applies to Elemental Damage}"
+    },
+    {
+      "inventory_id": "Offhand1",
+      "slot_x": 0,
+      "slot_y": 0,
+      "level_interval": [
+        77,
+        100
+      ],
+      "additional_text": "Khanda (Str/Dex Base)\r\n\r\n<b>{<m>{Stat Priority}}\r\n-------------------\r\n<s>{1. #% increased Physical Damage (local)\r\n2. Adds # to # Physical Damage (local)\r\n3. Adds # to # Cold Damage (local)\r\n4. #% increased Attribute Requirements (local)\r\n5. # to Level of all Attack Skills\r\n6. Leeches #% of Physical Damage as Mana (local)}\r\n\r\nДля двух Khanda нужен Giant's Blood и характеристики под оба меча."
+    },
+    {
+      "inventory_id": "Trinket1",
+      "slot_x": 4,
+      "slot_y": 0,
+      "unique_name": "Rite of Passage",
+      "level_interval": [
+        43,
+        100
+      ],
+      "additional_text": "<rgb(175, 96, 37)>{<b>{<m>{Rite of Passage}}}\r\n\r\n<b>{<m>{Stat Priority}}\r\n-------------------\r\n<s>{1. Possessed by Spirit Of The Wolf for (8-24) seconds on use (local)}"
+    },
+    {
+      "inventory_id": "Offhand3",
+      "slot_x": 0,
+      "slot_y": 0,
+      "unique_name": "Redblade Banner",
+      "level_interval": [
+        43,
+        100
+      ],
+      "additional_text": "<rgb(175, 96, 37)>{<b>{<m>{Redblade Banner}}}\r\n\r\n<b>{<m>{Stat Priority}}\r\n-------------------\r\n<s>{1. (16-37)% increased Block chance (local)\r\n2. (62-146)% increased Armour (local)\r\n3. +(16-37) to Strength\r\n4. +(78-183) to Stun Threshold\r\n5. Enemies in your Presence have double Power\r\n6. Gain Redblade Ferocity for (6-10) seconds when your Warcry counts at least (16-24) Power}"
+    }
+  ],
+  "description": "Дуэлянт, Мастер оружия. Bloodied Blade 1 с начала, Perforate с 14-го уровня персонажа и до 42-го включительно. С 41-го можно проверить Eviscerate 11 (41 силы, 41 ловкости, заряд Frenzy). После кампанийной связки следуй целевым подсказкам исходного билда Qordes."
+}
